@@ -50,38 +50,8 @@
 				<Event Id="2749641935" Name="Play__Robot_Vic__External_SDK_Playback_02" ObjectPath="\Events\Victor\Robot_Vic_SDK\Play__Robot_Vic__External_SDK_Playback_02" GUID="{B03F8F7F-9BDB-4433-9B7B-22D0D6CAA546}" DurationType="Unknown"/>
 				<Event Id="3168753800" Name="Play__Robot_Vic__External_Voice_Message" ObjectPath="\Events\Victor\Robot_Vic_Vo\Robot_Vic_Vo__External\Play__Robot_Vic__External_Voice_Message" GUID="{2395C973-4D89-452C-83BB-4E46558F31D3}" DurationType="Unknown"/>
 				<Event Id="2774572774" Name="Play__Robot_Vic__External_Voice_Text" ObjectPath="\Events\Victor\Robot_Vic_Vo\Robot_Vic_Vo__External\Play__Robot_Vic__External_Voice_Text" GUID="{90BAF5D1-0EBF-41F6-9B65-7A4AE35E977C}" DurationType="Unknown"/>
-				<Event Id="1721825381" Name="Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Cannot_Play_Song" ObjectPath="\Events\Victor\Robot_Vic_Alexa\Robot_Vic_Alexa__Sfx\Robot_Vic_Alexa__Sfx_Standard\Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Cannot_Play_Song" GUID="{A842FEE1-058E-4286-9107-771271BE39D8}" DurationType="OneShot" DurationMin="1.821500" DurationMax="1.896145"/>
-				<Event Id="2347545436" Name="Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Offline_Lost_Connection" ObjectPath="\Events\Victor\Robot_Vic_Alexa\Robot_Vic_Alexa__Sfx\Robot_Vic_Alexa__Sfx_Standard\Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Offline_Lost_Connection" GUID="{F03AA331-31CA-43FB-BB95-7B6C9BAB48E5}" DurationType="OneShot" DurationMin="2.473958" DurationMax="2.583750"/>
-				<Event Id="2960318302" Name="Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Offline_Not_Connected_To_Internet" ObjectPath="\Events\Victor\Robot_Vic_Alexa\Robot_Vic_Alexa__Sfx\Robot_Vic_Alexa__Sfx_Standard\Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Offline_Not_Connected_To_Internet" GUID="{E9AEE511-ACC7-4EB8-A78C-038CEC0B743D}" DurationType="OneShot" DurationMin="5.377958" DurationMax="5.520000"/>
-				<Event Id="1248646962" Name="Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Offline_Not_Connected_To_Service_Else" ObjectPath="\Events\Victor\Robot_Vic_Alexa\Robot_Vic_Alexa__Sfx\Robot_Vic_Alexa__Sfx_Standard\Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Offline_Not_Connected_To_Service_Else" GUID="{EC7F2D59-6CBE-41E9-B32C-415B0331AD7F}" DurationType="OneShot" DurationMin="4.417958" DurationMax="5.112000"/>
-				<Event Id="2172739081" Name="Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Offline_Not_Registered" ObjectPath="\Events\Victor\Robot_Vic_Alexa\Robot_Vic_Alexa__Sfx\Robot_Vic_Alexa__Sfx_Standard\Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Offline_Not_Registered" GUID="{9A967C32-E46D-465B-B90F-40FE2217FD55}" DurationType="OneShot" DurationMin="4.225958" DurationMax="4.392000"/>
-				<Event Id="2688639192" Name="Play__Robot_Vic_Alexa__External_Alerts_Pause" ObjectPath="\Events\Victor\Robot_Vic_Alexa\Robot_Vic_Alexa__Plugin_Pause_Unpause\Play__Robot_Vic_Alexa__External_Alerts_Pause" GUID="{F0BE141B-670B-4365-BB52-3D6415F3D7FD}" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
-				<Event Id="1768349824" Name="Play__Robot_Vic_Alexa__External_Alerts_Play" ObjectPath="\Events\Victor\Robot_Vic_Alexa\Play__Robot_Vic_Alexa__External_Alerts_Play" GUID="{0A92A260-07CB-43A3-9076-6D8EEFBD3DA6}" DurationType="Unknown"/>
-				<Event Id="2869910227" Name="Play__Robot_Vic_Alexa__External_Alerts_Resume" ObjectPath="\Events\Victor\Robot_Vic_Alexa\Robot_Vic_Alexa__Plugin_Pause_Unpause\Play__Robot_Vic_Alexa__External_Alerts_Resume" GUID="{F246B01B-6A31-4BB1-A40F-D2424CA3383F}" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
-				<Event Id="3478768817" Name="Play__Robot_Vic_Alexa__External_Media_Pause" ObjectPath="\Events\Victor\Robot_Vic_Alexa\Robot_Vic_Alexa__Plugin_Pause_Unpause\Play__Robot_Vic_Alexa__External_Media_Pause" GUID="{24C69C2C-AE83-4004-9156-4F7300FD8393}" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
-				<Event Id="857094875" Name="Play__Robot_Vic_Alexa__External_Media_Play" ObjectPath="\Events\Victor\Robot_Vic_Alexa\Play__Robot_Vic_Alexa__External_Media_Play" GUID="{B905CB18-26DA-4804-943A-BDF4F2C6465C}" DurationType="Unknown"/>
-				<Event Id="94934096" Name="Play__Robot_Vic_Alexa__External_Media_Resume" ObjectPath="\Events\Victor\Robot_Vic_Alexa\Robot_Vic_Alexa__Plugin_Pause_Unpause\Play__Robot_Vic_Alexa__External_Media_Resume" GUID="{E2B6D56B-4579-4CB2-93A7-BA00717E0A27}" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
-				<Event Id="2821049893" Name="Play__Robot_Vic_Alexa__External_Notifications_Pause" ObjectPath="\Events\Victor\Robot_Vic_Alexa\Robot_Vic_Alexa__Plugin_Pause_Unpause\Play__Robot_Vic_Alexa__External_Notifications_Pause" GUID="{6B24D351-DEE5-4294-943A-29E25DB820B3}" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
-				<Event Id="3096506751" Name="Play__Robot_Vic_Alexa__External_Notifications_Play" ObjectPath="\Events\Victor\Robot_Vic_Alexa\Play__Robot_Vic_Alexa__External_Notifications_Play" GUID="{4402CDF5-B97F-41CB-9F9C-39B530974019}" DurationType="Unknown"/>
-				<Event Id="4266515628" Name="Play__Robot_Vic_Alexa__External_Notifications_Resume" ObjectPath="\Events\Victor\Robot_Vic_Alexa\Robot_Vic_Alexa__Plugin_Pause_Unpause\Play__Robot_Vic_Alexa__External_Notifications_Resume" GUID="{DABC3257-854D-41F0-A00A-F26C668FD080}" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
-				<Event Id="1040115983" Name="Play__Robot_Vic_Alexa__External_Voice_Pause" ObjectPath="\Events\Victor\Robot_Vic_Alexa\Robot_Vic_Alexa__Plugin_Pause_Unpause\Play__Robot_Vic_Alexa__External_Voice_Pause" GUID="{F3DE9B49-BC68-45E5-9735-0A3E085E77D2}" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
-				<Event Id="1439924065" Name="Play__Robot_Vic_Alexa__External_Voice_Play" ObjectPath="\Events\Victor\Robot_Vic_Alexa\Play__Robot_Vic_Alexa__External_Voice_Play" GUID="{863704C5-191C-4555-858C-0A3EE4266CC9}" DurationType="Unknown"/>
-				<Event Id="3149295678" Name="Play__Robot_Vic_Alexa__External_Voice_Resume" ObjectPath="\Events\Victor\Robot_Vic_Alexa\Robot_Vic_Alexa__Plugin_Pause_Unpause\Play__Robot_Vic_Alexa__External_Voice_Resume" GUID="{2A63F4CE-0BEE-4AE7-B865-E25F76445B49}" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
-				<Event Id="1345769624" Name="Play__Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_01" ObjectPath="\Events\Victor\Robot_Vic_Alexa\Robot_Vic_Alexa__Sfx\Robot_Vic_Alexa__Sfx_Sml\Play__Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_01" GUID="{58D51F80-5D0C-4554-A209-EA27085CEE7D}" DurationType="OneShot" DurationMin="1.428980" DurationMax="1.428980"/>
-				<Event Id="1345769626" Name="Play__Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_03" ObjectPath="\Events\Victor\Robot_Vic_Alexa\Robot_Vic_Alexa__Sfx\Robot_Vic_Alexa__Sfx_Sml\Play__Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_03" GUID="{720A7328-4B62-487E-960A-1525708F53E4}" DurationType="OneShot" DurationMin="1.764989" DurationMax="1.764989"/>
-				<Event Id="1824844463" Name="Play__Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Connected" ObjectPath="\Events\Victor\Robot_Vic_Alexa\Robot_Vic_Alexa__Sfx\Robot_Vic_Alexa__Sfx_Sml\Play__Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Connected" GUID="{A707744B-0C6C-4829-B040-B7427BCF5653}" DurationType="OneShot" DurationMin="1.356984" DurationMax="1.356984"/>
-				<Event Id="815245339" Name="Play__Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Disconnected" ObjectPath="\Events\Victor\Robot_Vic_Alexa\Robot_Vic_Alexa__Sfx\Robot_Vic_Alexa__Sfx_Sml\Play__Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Disconnected" GUID="{32D0E874-7F85-48A5-A7B9-DD006E4E6D93}" DurationType="OneShot" DurationMin="1.260998" DurationMax="1.260998"/>
 				<Event Id="1150286419" Name="Play__Robot_Vic_Alexa__Sfx_Sml_State_Privacy_Mode_Off" ObjectPath="\Events\Victor\Robot_Vic_Alexa\Robot_Vic_Alexa__Sfx\Robot_Vic_Alexa__Sfx_Sml\Play__Robot_Vic_Alexa__Sfx_Sml_State_Privacy_Mode_Off" GUID="{B74D719A-C7D4-47F6-8847-9F07D45E726C}" DurationType="OneShot" DurationMin="0.450023" DurationMax="0.450023"/>
 				<Event Id="854495775" Name="Play__Robot_Vic_Alexa__Sfx_Sml_State_Privacy_Mode_On" ObjectPath="\Events\Victor\Robot_Vic_Alexa\Robot_Vic_Alexa__Sfx\Robot_Vic_Alexa__Sfx_Sml\Play__Robot_Vic_Alexa__Sfx_Sml_State_Privacy_Mode_On" GUID="{6452D28C-BDF4-4EB0-8B0C-A41DFE73D855}" DurationType="OneShot" DurationMin="0.350000" DurationMax="0.350000"/>
-				<Event Id="219117156" Name="Play__Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01" ObjectPath="\Events\Victor\Robot_Vic_Alexa\Robot_Vic_Alexa__Sfx\Robot_Vic_Alexa__Sfx_Sml\Play__Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01" GUID="{299D981C-80A0-4C7C-9FCD-B8F7E0774565}" DurationType="OneShot" DurationMin="6.060998" DurationMax="6.060998"/>
-				<Event Id="1818400219" Name="Play__Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01_Short" ObjectPath="\Events\Victor\Robot_Vic_Alexa\Robot_Vic_Alexa__Sfx\Robot_Vic_Alexa__Sfx_Sml\Play__Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01_Short" GUID="{11F1F427-0E27-41E7-BD99-D2339E11E6D1}" DurationType="OneShot" DurationMin="2.000476" DurationMax="2.000476"/>
-				<Event Id="219117159" Name="Play__Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02" ObjectPath="\Events\Victor\Robot_Vic_Alexa\Robot_Vic_Alexa__Sfx\Robot_Vic_Alexa__Sfx_Sml\Play__Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02" GUID="{2AF616D1-FCFB-4D8E-B4DC-27ED347FC37F}" DurationType="OneShot" DurationMin="6.060998" DurationMax="6.060998"/>
-				<Event Id="2441768920" Name="Play__Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02_Short" ObjectPath="\Events\Victor\Robot_Vic_Alexa\Robot_Vic_Alexa__Sfx\Robot_Vic_Alexa__Sfx_Sml\Play__Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02_Short" GUID="{DB3FFC97-9036-4210-A794-5CA29D0BF414}" DurationType="OneShot" DurationMin="2.000000" DurationMax="2.000000"/>
-				<Event Id="307430215" Name="Play__Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing" ObjectPath="\Events\Victor\Robot_Vic_Alexa\Robot_Vic_Alexa__Sfx\Robot_Vic_Alexa__Sfx_Sml\Play__Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing" GUID="{1E23D501-16E7-4BCF-9F0F-EE2E0F7145A8}" DurationType="OneShot" DurationMin="0.700000" DurationMax="0.700000"/>
-				<Event Id="2725306379" Name="Play__Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing_Touch" ObjectPath="\Events\Victor\Robot_Vic_Alexa\Robot_Vic_Alexa__Sfx\Robot_Vic_Alexa__Sfx_Sml\Play__Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing_Touch" GUID="{7817BDE5-E278-4B88-A5E1-1E4725AC73C8}" DurationType="OneShot" DurationMin="0.700000" DurationMax="0.700000"/>
-				<Event Id="1370162399" Name="Play__Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound" ObjectPath="\Events\Victor\Robot_Vic_Alexa\Robot_Vic_Alexa__Sfx\Robot_Vic_Alexa__Sfx_Sml\Play__Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound" GUID="{0EA377D0-A0E5-425A-8397-4D7427B2C663}" DurationType="OneShot" DurationMin="0.471950" DurationMax="0.471950"/>
-				<Event Id="1028223059" Name="Play__Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound_Touch" ObjectPath="\Events\Victor\Robot_Vic_Alexa\Robot_Vic_Alexa__Sfx\Robot_Vic_Alexa__Sfx_Sml\Play__Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound_Touch" GUID="{9DA23A0C-646C-4778-A565-99ACF4B0FC4F}" DurationType="OneShot" DurationMin="0.471950" DurationMax="0.471950"/>
-				<Event Id="4035154116" Name="Play__Robot_Vic_Alexa__Sfx_Sml_Utility_500ms_Blank" ObjectPath="\Events\Victor\Robot_Vic_Alexa\Robot_Vic_Alexa__Sfx\Robot_Vic_Alexa__Sfx_Sml\Play__Robot_Vic_Alexa__Sfx_Sml_Utility_500ms_Blank" GUID="{F8EBB6AC-64AB-4A4E-A771-A3C32D3ED38E}" DurationType="OneShot" DurationMin="0.500000" DurationMax="0.500000"/>
 				<Event Id="3575715931" Name="Play__Robot_Vic_Scene__Anim_Abort" ObjectPath="\Events\Victor\Robot_Vic_Sfx\Robot_Vic_Scene\Play__Robot_Vic_Scene__Anim_Abort" GUID="{AEECE2AA-479E-404D-BF9D-B24645350FDF}" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
 				<Event Id="2023173047" Name="Play__Robot_Vic_Scene__Low_Power_Mode_Off" ObjectPath="\Events\Victor\Robot_Vic_Sfx\Robot_Vic_Scene\Play__Robot_Vic_Scene__Low_Power_Mode_Off" GUID="{1B7BF37B-FEFD-494E-89F0-8B1E0862FD25}" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
 				<Event Id="596052867" Name="Play__Robot_Vic_Scene__Low_Power_Mode_On" ObjectPath="\Events\Victor\Robot_Vic_Sfx\Robot_Vic_Scene\Play__Robot_Vic_Scene__Low_Power_Mode_On" GUID="{5A9565E3-C3D8-4138-AFAE-CA14AB042705}" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
@@ -90,8 +60,6 @@
 				<Event Id="1987410443" Name="Play__Robot_Vic_Scene__Quiet_On" ObjectPath="\Events\Victor\Robot_Vic_Sfx\Robot_Vic_Scene\Play__Robot_Vic_Scene__Quiet_On" GUID="{165F3495-06C5-43B8-A8FC-8EB28D25E284}" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
 				<Event Id="2676091470" Name="Play__Robot_Vic_Scene__Working_On_It_Off" ObjectPath="\Events\Victor\Robot_Vic_Sfx\Robot_Vic_Scene\Play__Robot_Vic_Scene__Working_On_It_Off" GUID="{76ED7DC5-A41B-4FFB-A932-7F9276583792}" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
 				<Event Id="238773808" Name="Play__Robot_Vic_Scene__Working_On_It_On" ObjectPath="\Events\Victor\Robot_Vic_Sfx\Robot_Vic_Scene\Play__Robot_Vic_Scene__Working_On_It_On" GUID="{1E937A98-D4AA-4695-BD09-F0811572A1E5}" MaxAttenuation="0.000000" DurationType="OneShot" DurationMin="0.000000" DurationMax="0.000000"/>
-				<Event Id="652872314" Name="Play__Robot_Vic_Sfx__Alexa_Display_Off" ObjectPath="\Events\Victor\Robot_Vic_Sfx\Robot_Vic_Sfx__Misc\Robot_Vic_Sfx_Alexa_Misc\Play__Robot_Vic_Sfx__Alexa_Display_Off" GUID="{E970F1EC-FB44-4CCF-9C75-0E273E4BBAC7}" DurationType="OneShot" DurationMin="0.692286" DurationMax="0.692286"/>
-				<Event Id="2943586044" Name="Play__Robot_Vic_Sfx__Alexa_Display_On" ObjectPath="\Events\Victor\Robot_Vic_Sfx\Robot_Vic_Sfx__Misc\Robot_Vic_Sfx_Alexa_Misc\Play__Robot_Vic_Sfx__Alexa_Display_On" GUID="{5F7B0A1C-3432-4D02-9EB6-4FBEC46B7913}" DurationType="OneShot" DurationMin="0.644542" DurationMax="0.644542"/>
 				<Event Id="1135332675" Name="Play__Robot_Vic_Sfx__Attention_Device_Loop_Play" ObjectPath="\Events\Victor\Robot_Vic_Sfx\Robot_Vic_Sfx__Misc\Robot_Vic_Sfx__Attention_Device\Play__Robot_Vic_Sfx__Attention_Device_Loop_Play" GUID="{6C6AB91F-5449-4E47-8C7B-DC88F3A8A443}" DurationType="Infinite"/>
 				<Event Id="3705436708" Name="Play__Robot_Vic_Sfx__Attention_Device_Phone" ObjectPath="\Events\Victor\Robot_Vic_Sfx\Robot_Vic_Sfx__Misc\Robot_Vic_Sfx__Attention_Device\Play__Robot_Vic_Sfx__Attention_Device_Phone" GUID="{4792FB90-CB54-42BC-AF9A-14A79EA58DFD}" DurationType="OneShot" DurationMin="1.704167" DurationMax="1.704167"/>
 				<Event Id="2989671047" Name="Play__Robot_Vic_Sfx__Behavior_Playback_Audio" ObjectPath="\Events\Dev_Debug\Playback_Audio_Prototype\Play__Robot_Vic_Sfx__Behavior_Playback_Audio" GUID="{D47B4CC6-EB60-41FC-81E8-27E0CBC55219}" DurationType="Unknown"/>
@@ -697,10 +665,6 @@
 					<ShortName>Robot_Vic_Sfx__Tread_Surprised_Long_03_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Tread_Surprised_Long_03_WM_18FE9C92.wem</Path>
 				</File>
-				<File Id="40446947" Language="SFX">
-					<ShortName>Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_03.wav</ShortName>
-					<Path>SFX\Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_03_45A4862A.wem</Path>
-				</File>
 				<File Id="41118270" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Scrn_Curious_Short_04_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Scrn_Curious_Short_04_WM_18FE9C92.wem</Path>
@@ -1277,10 +1241,6 @@
 					<ShortName>Robot_Vic_Sfx__Head_Curious_Short_10_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Head_Curious_Short_10_WM_18FE9C92.wem</Path>
 				</File>
-				<File Id="191172541" Language="SFX">
-					<ShortName>Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02_Short.wav</ShortName>
-					<Path>SFX\Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02_Short_18FE9C92.wem</Path>
-				</File>
 				<File Id="192672482" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Scrn_Sad_Long_02_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Scrn_Sad_Long_02_WM_18FE9C92.wem</Path>
@@ -1465,10 +1425,6 @@
 					<ShortName>Robot_Vic_Sfx__Knowledge_Graph_Searching_Loop_Start_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Knowledge_Graph_Searching_Loop_Start_WM_18FE9C92.wem</Path>
 				</File>
-				<File Id="237790303" Language="SFX">
-					<ShortName>en_us_avs_system_prompt_error_offline_lost_connection.wav</ShortName>
-					<Path>SFX\en_us_avs_system_prompt_error_offline_lost_connection_E107B17A.wem</Path>
-				</File>
 				<File Id="239504915" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Lift_Surprised_Short_06_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Lift_Surprised_Short_06_WM_18FE9C92.wem</Path>
@@ -1488,10 +1444,6 @@
 				<File Id="246669155" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Lift_Neutral_Short_04_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Lift_Neutral_Short_04_WM_18FE9C92.wem</Path>
-				</File>
-				<File Id="247820993" Language="SFX">
-					<ShortName>En_Uk_Avs_System_Prompt_Error_Cannot_Play_Song.wav</ShortName>
-					<Path>SFX\En_Uk_Avs_System_Prompt_Error_Cannot_Play_Song_18FE9C92.wem</Path>
 				</File>
 				<File Id="247835548" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Scrn_Neutral_01_WM.wav</ShortName>
@@ -1677,14 +1629,6 @@
 					<ShortName>Robot_Vic_Sfx__Lift_End_Click_03_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Lift_End_Click_03_WM_18FE9C92.wem</Path>
 				</File>
-				<File Id="290050951" Language="SFX">
-					<ShortName>Robot_Vic_Sfx__Dsp_Loop_Off_WM.wav</ShortName>
-					<Path>SFX\Robot_Vic_Sfx__Dsp_Loop_Off_WM_727FBCB9.wem</Path>
-				</File>
-				<File Id="291133127" Language="SFX">
-					<ShortName>En_Uk_Avs_System_Prompt_Error_Offline_Not_Connected_To_Service_Else.wav</ShortName>
-					<Path>SFX\En_Uk_Avs_System_Prompt_Error_Offline_Not_Connected_To_Service_Else_18FE9C92.wem</Path>
-				</File>
 				<File Id="293006644" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Tread_Happy_Long_01_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Tread_Happy_Long_01_WM_18FE9C92.wem</Path>
@@ -1760,10 +1704,6 @@
 				<File Id="320748227" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Scrn_Neutral_02_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Scrn_Neutral_02_WM_18FE9C92.wem</Path>
-				</File>
-				<File Id="321168154" Language="SFX">
-					<ShortName>Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing_Touch.wav</ShortName>
-					<Path>SFX\Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing_Touch_18FE9C92.wem</Path>
 				</File>
 				<File Id="321233396" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Emote_Happy_Short_02_WM.wav</ShortName>
@@ -1853,10 +1793,6 @@
 					<ShortName>Robot_Vic_Sfx__Lift_Curious_Long_03_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Lift_Curious_Long_03_WM_18FE9C92.wem</Path>
 				</File>
-				<File Id="354457250" Language="SFX">
-					<ShortName>En_Us_Avs_System_Prompt_Error_Cannot_Play_Song.wav</ShortName>
-					<Path>SFX\En_Us_Avs_System_Prompt_Error_Cannot_Play_Song_18FE9C92.wem</Path>
-				</File>
 				<File Id="355588167" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Lift_Happy_Long_06_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Lift_Happy_Long_06_WM_18FE9C92.wem</Path>
@@ -1884,10 +1820,6 @@
 				<File Id="362362777" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Emote_Greeting_Goodnight_Sleep_03_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Emote_Greeting_Goodnight_Sleep_03_WM_18FE9C92.wem</Path>
-				</File>
-				<File Id="363871174" Language="SFX">
-					<ShortName>En_Au_Avs_System_Prompt_Error_Cannot_Play_Song.wav</ShortName>
-					<Path>SFX\En_Au_Avs_System_Prompt_Error_Cannot_Play_Song_18FE9C92.wem</Path>
 				</File>
 				<File Id="369664963" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Lift_Angry_Long_09_WM.wav</ShortName>
@@ -1949,10 +1881,6 @@
 					<ShortName>Robot_Vic_Sfx__Scrn_Happy_02_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Scrn_Happy_02_WM_18FE9C92.wem</Path>
 				</File>
-				<File Id="384248499" Language="SFX">
-					<ShortName>en_us_avs_system_prompt_error_offline_not_registered.wav</ShortName>
-					<Path>SFX\en_us_avs_system_prompt_error_offline_not_registered_18FE9C92.wem</Path>
-				</File>
 				<File Id="385451478" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Lift_Curious_Short_09_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Lift_Curious_Short_09_WM_18FE9C92.wem</Path>
@@ -1989,10 +1917,6 @@
 					<ShortName>Robot_Vic_Sfx__Camera_Flash_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Camera_Flash_WM_18FE9C92.wem</Path>
 				</File>
-				<File Id="390975124" Language="SFX">
-					<ShortName>En_Au_Avs_System_Prompt_Error_Offline_Not_Connected_To_Internet.wav</ShortName>
-					<Path>SFX\En_Au_Avs_System_Prompt_Error_Offline_Not_Connected_To_Internet_18FE9C92.wem</Path>
-				</File>
 				<File Id="392222669" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Scrn_Surprised_Long_03_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Scrn_Surprised_Long_03_WM_18FE9C92.wem</Path>
@@ -2000,10 +1924,6 @@
 				<File Id="393881771" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Snowglobe_Chime_Loop_Slow_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Snowglobe_Chime_Loop_Slow_WM_6B7025EC.wem</Path>
-				</File>
-				<File Id="397869776" Language="SFX">
-					<ShortName>Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Disconnected.wav</ShortName>
-					<Path>SFX\Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Disconnected_18FE9C92.wem</Path>
 				</File>
 				<File Id="398897657" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Emote_Greeting_Goodbye_Sad_03_WM.wav</ShortName>
@@ -2221,10 +2141,6 @@
 					<ShortName>Robot_Vic_Sfx__Wake_Word_Success_Processing_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Wake_Word_Success_Processing_WM_18FE9C92.wem</Path>
 				</File>
-				<File Id="462646033" Language="SFX">
-					<ShortName>Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01_Short.wav</ShortName>
-					<Path>SFX\Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01_Short_18FE9C92.wem</Path>
-				</File>
 				<File Id="463877779" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Scrn_Surprised_Short_04_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Scrn_Surprised_Short_04_WM_5C64CEA8.wem</Path>
@@ -2256,10 +2172,6 @@
 				<File Id="470869941" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Lift_Curious_Short_06_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Lift_Curious_Short_06_WM_18FE9C92.wem</Path>
-				</File>
-				<File Id="471992505" Language="SFX">
-					<ShortName>En_Au_Avs_System_Prompt_Error_Offline_Not_Registered.wav</ShortName>
-					<Path>SFX\En_Au_Avs_System_Prompt_Error_Offline_Not_Registered_18FE9C92.wem</Path>
 				</File>
 				<File Id="473161517" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Emote_Feedback_Shut_Up_Come_At_Me_01_WM.wav</ShortName>
@@ -2297,10 +2209,6 @@
 					<ShortName>Robot_Vic_Sfx__Scrn_Angry_Long_02_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Scrn_Angry_Long_02_WM_34D673F8.wem</Path>
 				</File>
-				<File Id="484853542" Language="SFX">
-					<ShortName>En_Au_Avs_System_Prompt_Error_Offline_Lost_Connection.wav</ShortName>
-					<Path>SFX\En_Au_Avs_System_Prompt_Error_Offline_Lost_Connection_39577E40.wem</Path>
-				</File>
 				<File Id="485036909" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Power_On_Crooked_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Power_On_Crooked_WM_18FE9C92.wem</Path>
@@ -2308,10 +2216,6 @@
 				<File Id="485395267" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Emote_Curious_Long_02_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Emote_Curious_Long_02_WM_18FE9C92.wem</Path>
-				</File>
-				<File Id="487935627" Language="SFX">
-					<ShortName>Robot_Vic_Sfx__Timer_Set_WM.wav</ShortName>
-					<Path>SFX\Robot_Vic_Sfx__Timer_Set_WM_75863587.wem</Path>
 				</File>
 				<File Id="488485103" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Blackjack_Deal_WM.wav</ShortName>
@@ -2397,10 +2301,6 @@
 					<ShortName>Robot_Vic_Sfx__Head_Curious_Long_08_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Head_Curious_Long_08_WM_C0D8B04C.wem</Path>
 				</File>
-				<File Id="536768976" Language="SFX">
-					<ShortName>Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound_Touch.wav</ShortName>
-					<Path>SFX\Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound_Touch_18FE9C92.wem</Path>
-				</File>
 				<File Id="537357337" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Head_Curious_Micro_02_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Head_Curious_Micro_02_WM_65687DD5.wem</Path>
@@ -2445,10 +2345,6 @@
 					<ShortName>Robot_Vo__Shared_Curious_Mutter_15_WM.wav</ShortName>
 					<Path>Voices\English(US)\Robot_Vo__Shared_Curious_Mutter_15_WM_BC92AD9E.wem</Path>
 				</File>
-				<File Id="552855875" Language="SFX">
-					<ShortName>Robot_Vic_Alexa__Sfx_Sml_Utility_500ms_Blank.wav</ShortName>
-					<Path>SFX\Robot_Vic_Alexa__Sfx_Sml_Utility_500ms_Blank_18FE9C92.wem</Path>
-				</File>
 				<File Id="554114233" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Emote_Curious_Short_02_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Emote_Curious_Short_02_WM_18FE9C92.wem</Path>
@@ -2468,10 +2364,6 @@
 				<File Id="556614505" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Lift_Sad_Micro_02_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Lift_Sad_Micro_02_WM_18FE9C92.wem</Path>
-				</File>
-				<File Id="557810698" Language="SFX">
-					<ShortName>en_us_avs_system_prompt_error_offline_not_connected_to_internet.wav</ShortName>
-					<Path>SFX\en_us_avs_system_prompt_error_offline_not_connected_to_internet_18FE9C92.wem</Path>
 				</File>
 				<File Id="557883551" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Lift_Excited_Micro_03_WM.wav</ShortName>
@@ -2797,10 +2689,6 @@
 					<ShortName>Robot_Vic_Sfx__Lift_Frustrated_Long_05_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Lift_Frustrated_Long_05_WM_18FE9C92.wem</Path>
 				</File>
-				<File Id="672491669" Language="SFX">
-					<ShortName>En_Uk_Avs_System_Prompt_Error_Offline_Not_Registered.wav</ShortName>
-					<Path>SFX\En_Uk_Avs_System_Prompt_Error_Offline_Not_Registered_18FE9C92.wem</Path>
-				</File>
 				<File Id="672523313" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Holiday_Lights_Build_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Holiday_Lights_Build_WM_18FE9C92.wem</Path>
@@ -2856,10 +2744,6 @@
 				<File Id="692693565" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Head_Curious_Micro_08_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Head_Curious_Micro_08_WM_11DFCDB4.wem</Path>
-				</File>
-				<File Id="693349085" Language="SFX">
-					<ShortName>Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound.wav</ShortName>
-					<Path>SFX\Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound_18FE9C92.wem</Path>
 				</File>
 				<File Id="694133480" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Lift_Surprised_Long_06_WM.wav</ShortName>
@@ -3033,10 +2917,6 @@
 					<ShortName>Robot_Vic_Sfx__Holiday_Confetti_Explode_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Holiday_Confetti_Explode_WM_18FE9C92.wem</Path>
 				</File>
-				<File Id="771240503" Language="SFX">
-					<ShortName>Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Connected.wav</ShortName>
-					<Path>SFX\Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Connected_18FE9C92.wem</Path>
-				</File>
 				<File Id="771839792" Language="SFX">
 					<ShortName>Vic_Robot_Sfx_Lift_High_Petting_Level_02_02_48k_WM.wav</ShortName>
 					<Path>SFX\Vic_Robot_Sfx_Lift_High_Petting_Level_02_02_48k_WM_18FE9C92.wem</Path>
@@ -3097,10 +2977,6 @@
 					<ShortName>Robot_Vic_Sfx__Lift_Frustrated_Micro_01_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Lift_Frustrated_Micro_01_WM_18FE9C92.wem</Path>
 				</File>
-				<File Id="798725762" Language="SFX">
-					<ShortName>Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing.wav</ShortName>
-					<Path>SFX\Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing_18FE9C92.wem</Path>
-				</File>
 				<File Id="798994491" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Timer_Beep_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Timer_Beep_WM_18FE9C92.wem</Path>
@@ -3116,10 +2992,6 @@
 				<File Id="801498834" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Lift_Curious_Short_07_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Lift_Curious_Short_07_WM_18FE9C92.wem</Path>
-				</File>
-				<File Id="804950849" Language="SFX">
-					<ShortName>Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01.wav</ShortName>
-					<Path>SFX\Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01_18FE9C92.wem</Path>
 				</File>
 				<File Id="805423319" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Holiday_Confetti_Build_WM.wav</ShortName>
@@ -3140,10 +3012,6 @@
 				<File Id="814123033" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Emote_Weather_Windy_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Emote_Weather_Windy_WM_18FE9C92.wem</Path>
-				</File>
-				<File Id="815558874" Language="SFX">
-					<ShortName>En_Uk_Avs_System_Prompt_Error_Offline_Not_Connected_To_Internet.wav</ShortName>
-					<Path>SFX\En_Uk_Avs_System_Prompt_Error_Offline_Not_Connected_To_Internet_18FE9C92.wem</Path>
 				</File>
 				<File Id="820832547" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Attention_Device_Start_WM.wav</ShortName>
@@ -3269,10 +3137,6 @@
 					<ShortName>Robot_Vic_Sfx__Lift_Neutral_Micro_05_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Lift_Neutral_Micro_05_WM_18FE9C92.wem</Path>
 				</File>
-				<File Id="885518248" Language="SFX">
-					<ShortName>En_Au_Avs_System_Prompt_Error_Offline_Not_Connected_To_Service_Else.wav</ShortName>
-					<Path>SFX\En_Au_Avs_System_Prompt_Error_Offline_Not_Connected_To_Service_Else_18FE9C92.wem</Path>
-				</File>
 				<File Id="886620625" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Head_Curious_Long_10_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Head_Curious_Long_10_WM_B3739C33.wem</Path>
@@ -3372,10 +3236,6 @@
 				<File Id="920315529" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Lift_Angry_Micro_03_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Lift_Angry_Micro_03_WM_18FE9C92.wem</Path>
-				</File>
-				<File Id="921668592" Language="SFX">
-					<ShortName>Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_01.wav</ShortName>
-					<Path>SFX\Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_01_18FE9C92.wem</Path>
 				</File>
 				<File Id="921863983" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Weather_Stars_WM.wav</ShortName>
@@ -3513,10 +3373,6 @@
 					<ShortName>Robot_Vic_Sfx__Low_Light_Charging_2_Start_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Low_Light_Charging_2_Start_WM_18FE9C92.wem</Path>
 				</File>
-				<File Id="967572836" Language="SFX">
-					<ShortName>En_Uk_Avs_System_Prompt_Error_Offline_Lost_Connection.wav</ShortName>
-					<Path>SFX\En_Uk_Avs_System_Prompt_Error_Offline_Lost_Connection_7ACD883A.wem</Path>
-				</File>
 				<File Id="967700349" Language="English(US)">
 					<ShortName>Robot_Vo__Shared_Angry_Muttering_19_WM.wav</ShortName>
 					<Path>Voices\English(US)\Robot_Vo__Shared_Angry_Muttering_19_WM_BC92AD9E.wem</Path>
@@ -3540,10 +3396,6 @@
 				<File Id="972160913" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Lift_Excited_Short_08_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Lift_Excited_Short_08_WM_18FE9C92.wem</Path>
-				</File>
-				<File Id="973934898" Language="SFX">
-					<ShortName>Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02.wav</ShortName>
-					<Path>SFX\Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02_18FE9C92.wem</Path>
 				</File>
 				<File Id="974718992" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Lift_Angry_Micro_08_WM.wav</ShortName>
@@ -3792,10 +3644,6 @@
 				<File Id="1067599833" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__No_Wifi_Icon_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__No_Wifi_Icon_WM_18FE9C92.wem</Path>
-				</File>
-				<File Id="1067902202" Language="SFX">
-					<ShortName>en_us_avs_system_prompt_error_offline_not_connected_to_service_else.wav</ShortName>
-					<Path>SFX\en_us_avs_system_prompt_error_offline_not_connected_to_service_else_18FE9C92.wem</Path>
 				</File>
 				<File Id="1068878282" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Emote_Greeting_Hello_04_WM.wav</ShortName>
@@ -4093,11 +3941,6 @@
 					<ShortName>Robot_Vic_Sfx__Tread_Surprised_Long_03_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Tread_Surprised_Long_03_WM_18FE9C92.wem</Path>
 					<PrefetchSize>2764</PrefetchSize>
-				</File>
-				<File Id="40446947" Language="SFX">
-					<ShortName>Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_03.wav</ShortName>
-					<Path>SFX\Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_03_45A4862A.wem</Path>
-					<PrefetchSize>1864</PrefetchSize>
 				</File>
 				<File Id="41118270" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Scrn_Curious_Short_04_WM.wav</ShortName>
@@ -4986,11 +4829,6 @@
 					<Path>SFX\Robot_Vic_Sfx__Head_Curious_Short_10_WM_18FE9C92.wem</Path>
 					<PrefetchSize>1864</PrefetchSize>
 				</File>
-				<File Id="191172541" Language="SFX">
-					<ShortName>Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02_Short.wav</ShortName>
-					<Path>SFX\Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02_Short_18FE9C92.wem</Path>
-					<PrefetchSize>1864</PrefetchSize>
-				</File>
 				<File Id="191356294" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Head_Happy_Long_08_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Head_Happy_Long_08_WM_18FE9C92.wem</Path>
@@ -5242,11 +5080,6 @@
 					<Path>SFX\Robot_Vic_Sfx__Knowledge_Graph_Searching_Loop_Start_WM_18FE9C92.wem</Path>
 					<PrefetchSize>1864</PrefetchSize>
 				</File>
-				<File Id="237790303" Language="SFX">
-					<ShortName>en_us_avs_system_prompt_error_offline_lost_connection.wav</ShortName>
-					<Path>SFX\en_us_avs_system_prompt_error_offline_lost_connection_E107B17A.wem</Path>
-					<PrefetchSize>1864</PrefetchSize>
-				</File>
 				<File Id="239504915" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Lift_Surprised_Short_06_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Lift_Surprised_Short_06_WM_18FE9C92.wem</Path>
@@ -5274,11 +5107,6 @@
 				<File Id="246669155" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Lift_Neutral_Short_04_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Lift_Neutral_Short_04_WM_18FE9C92.wem</Path>
-					<PrefetchSize>1864</PrefetchSize>
-				</File>
-				<File Id="247820993" Language="SFX">
-					<ShortName>En_Uk_Avs_System_Prompt_Error_Cannot_Play_Song.wav</ShortName>
-					<Path>SFX\En_Uk_Avs_System_Prompt_Error_Cannot_Play_Song_18FE9C92.wem</Path>
 					<PrefetchSize>1864</PrefetchSize>
 				</File>
 				<File Id="247835548" Language="SFX">
@@ -5565,19 +5393,9 @@
 					<ShortName>Robot_Vic_Sfx__Lift_End_Click_03_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Lift_End_Click_03_WM_18FE9C92.wem</Path>
 				</File>
-				<File Id="290050951" Language="SFX">
-					<ShortName>Robot_Vic_Sfx__Dsp_Loop_Off_WM.wav</ShortName>
-					<Path>SFX\Robot_Vic_Sfx__Dsp_Loop_Off_WM_727FBCB9.wem</Path>
-					<PrefetchSize>2764</PrefetchSize>
-				</File>
 				<File Id="290299520" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Head_Neutral_Short_02_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Head_Neutral_Short_02_WM_18FE9C92.wem</Path>
-				</File>
-				<File Id="291133127" Language="SFX">
-					<ShortName>En_Uk_Avs_System_Prompt_Error_Offline_Not_Connected_To_Service_Else.wav</ShortName>
-					<Path>SFX\En_Uk_Avs_System_Prompt_Error_Offline_Not_Connected_To_Service_Else_18FE9C92.wem</Path>
-					<PrefetchSize>1864</PrefetchSize>
 				</File>
 				<File Id="293006644" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Tread_Happy_Long_01_WM.wav</ShortName>
@@ -5713,11 +5531,6 @@
 					<ShortName>Robot_Vic_Sfx__Scrn_Neutral_02_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Scrn_Neutral_02_WM_18FE9C92.wem</Path>
 					<PrefetchSize>2764</PrefetchSize>
-				</File>
-				<File Id="321168154" Language="SFX">
-					<ShortName>Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing_Touch.wav</ShortName>
-					<Path>SFX\Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing_Touch_18FE9C92.wem</Path>
-					<PrefetchSize>1864</PrefetchSize>
 				</File>
 				<File Id="321233396" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Emote_Happy_Short_02_WM.wav</ShortName>
@@ -5860,11 +5673,6 @@
 					<Path>SFX\Robot_Vic_Sfx__Lift_Curious_Long_03_WM_18FE9C92.wem</Path>
 					<PrefetchSize>1864</PrefetchSize>
 				</File>
-				<File Id="354457250" Language="SFX">
-					<ShortName>En_Us_Avs_System_Prompt_Error_Cannot_Play_Song.wav</ShortName>
-					<Path>SFX\En_Us_Avs_System_Prompt_Error_Cannot_Play_Song_18FE9C92.wem</Path>
-					<PrefetchSize>1864</PrefetchSize>
-				</File>
 				<File Id="355588167" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Lift_Happy_Long_06_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Lift_Happy_Long_06_WM_18FE9C92.wem</Path>
@@ -5893,11 +5701,6 @@
 				<File Id="362362777" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Emote_Greeting_Goodnight_Sleep_03_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Emote_Greeting_Goodnight_Sleep_03_WM_18FE9C92.wem</Path>
-					<PrefetchSize>1864</PrefetchSize>
-				</File>
-				<File Id="363871174" Language="SFX">
-					<ShortName>En_Au_Avs_System_Prompt_Error_Cannot_Play_Song.wav</ShortName>
-					<Path>SFX\En_Au_Avs_System_Prompt_Error_Cannot_Play_Song_18FE9C92.wem</Path>
 					<PrefetchSize>1864</PrefetchSize>
 				</File>
 				<File Id="367142293" Language="SFX">
@@ -5981,11 +5784,6 @@
 					<Path>SFX\Robot_Vic_Sfx__Scrn_Happy_02_WM_18FE9C92.wem</Path>
 					<PrefetchSize>2764</PrefetchSize>
 				</File>
-				<File Id="384248499" Language="SFX">
-					<ShortName>en_us_avs_system_prompt_error_offline_not_registered.wav</ShortName>
-					<Path>SFX\en_us_avs_system_prompt_error_offline_not_registered_18FE9C92.wem</Path>
-					<PrefetchSize>1864</PrefetchSize>
-				</File>
 				<File Id="385451478" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Lift_Curious_Short_09_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Lift_Curious_Short_09_WM_18FE9C92.wem</Path>
@@ -6043,11 +5841,6 @@
 					<Path>SFX\Robot_Vic_Sfx__Camera_Flash_WM_18FE9C92.wem</Path>
 					<PrefetchSize>1864</PrefetchSize>
 				</File>
-				<File Id="390975124" Language="SFX">
-					<ShortName>En_Au_Avs_System_Prompt_Error_Offline_Not_Connected_To_Internet.wav</ShortName>
-					<Path>SFX\En_Au_Avs_System_Prompt_Error_Offline_Not_Connected_To_Internet_18FE9C92.wem</Path>
-					<PrefetchSize>1864</PrefetchSize>
-				</File>
 				<File Id="391546754" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Head_Happy_Micro_07_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Head_Happy_Micro_07_WM_18FE9C92.wem</Path>
@@ -6065,11 +5858,6 @@
 				<File Id="395297279" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Head_Neutral_Micro_04_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Head_Neutral_Micro_04_WM_18FE9C92.wem</Path>
-				</File>
-				<File Id="397869776" Language="SFX">
-					<ShortName>Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Disconnected.wav</ShortName>
-					<Path>SFX\Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Disconnected_18FE9C92.wem</Path>
-					<PrefetchSize>1864</PrefetchSize>
 				</File>
 				<File Id="398897657" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Emote_Greeting_Goodbye_Sad_03_WM.wav</ShortName>
@@ -6406,11 +6194,6 @@
 					<Path>SFX\Robot_Vic_Sfx__Wake_Word_Success_Processing_WM_18FE9C92.wem</Path>
 					<PrefetchSize>1864</PrefetchSize>
 				</File>
-				<File Id="462646033" Language="SFX">
-					<ShortName>Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01_Short.wav</ShortName>
-					<Path>SFX\Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01_Short_18FE9C92.wem</Path>
-					<PrefetchSize>1864</PrefetchSize>
-				</File>
 				<File Id="463717889" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Head_Frustrated_Short_09_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Head_Frustrated_Short_09_WM_50A5EAC8.wem</Path>
@@ -6470,11 +6253,6 @@
 				<File Id="471904921" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Head_Neutral_Long_06_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Head_Neutral_Long_06_WM_18FE9C92.wem</Path>
-				</File>
-				<File Id="471992505" Language="SFX">
-					<ShortName>En_Au_Avs_System_Prompt_Error_Offline_Not_Registered.wav</ShortName>
-					<Path>SFX\En_Au_Avs_System_Prompt_Error_Offline_Not_Registered_18FE9C92.wem</Path>
-					<PrefetchSize>1864</PrefetchSize>
 				</File>
 				<File Id="473161517" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Emote_Feedback_Shut_Up_Come_At_Me_01_WM.wav</ShortName>
@@ -6537,11 +6315,6 @@
 					<Path>SFX\Robot_Vic_Sfx__Scrn_Angry_Long_02_WM_34D673F8.wem</Path>
 					<PrefetchSize>2764</PrefetchSize>
 				</File>
-				<File Id="484853542" Language="SFX">
-					<ShortName>En_Au_Avs_System_Prompt_Error_Offline_Lost_Connection.wav</ShortName>
-					<Path>SFX\En_Au_Avs_System_Prompt_Error_Offline_Lost_Connection_39577E40.wem</Path>
-					<PrefetchSize>1864</PrefetchSize>
-				</File>
 				<File Id="485036909" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Power_On_Crooked_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Power_On_Crooked_WM_18FE9C92.wem</Path>
@@ -6550,11 +6323,6 @@
 				<File Id="485395267" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Emote_Curious_Long_02_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Emote_Curious_Long_02_WM_18FE9C92.wem</Path>
-					<PrefetchSize>1864</PrefetchSize>
-				</File>
-				<File Id="487935627" Language="SFX">
-					<ShortName>Robot_Vic_Sfx__Timer_Set_WM.wav</ShortName>
-					<Path>SFX\Robot_Vic_Sfx__Timer_Set_WM_75863587.wem</Path>
 					<PrefetchSize>1864</PrefetchSize>
 				</File>
 				<File Id="488485103" Language="SFX">
@@ -6717,11 +6485,6 @@
 					<Path>SFX\Robot_Vic_Sfx__Head_Curious_Long_08_WM_C0D8B04C.wem</Path>
 					<PrefetchSize>1864</PrefetchSize>
 				</File>
-				<File Id="536768976" Language="SFX">
-					<ShortName>Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound_Touch.wav</ShortName>
-					<Path>SFX\Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound_Touch_18FE9C92.wem</Path>
-					<PrefetchSize>1864</PrefetchSize>
-				</File>
 				<File Id="537088217" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Head_Excited_Micro_06_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Head_Excited_Micro_06_WM_E32D703C.wem</Path>
@@ -6791,11 +6554,6 @@
 					<Path>Voices\English(US)\Robot_Vo__Shared_Curious_Mutter_15_WM_BC92AD9E.wem</Path>
 					<PrefetchSize>1922</PrefetchSize>
 				</File>
-				<File Id="552855875" Language="SFX">
-					<ShortName>Robot_Vic_Alexa__Sfx_Sml_Utility_500ms_Blank.wav</ShortName>
-					<Path>SFX\Robot_Vic_Alexa__Sfx_Sml_Utility_500ms_Blank_18FE9C92.wem</Path>
-					<PrefetchSize>1864</PrefetchSize>
-				</File>
 				<File Id="553343996" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Head_Surprised_Micro_02_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Head_Surprised_Micro_02_WM_18FE9C92.wem</Path>
@@ -6827,11 +6585,6 @@
 				<File Id="556614505" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Lift_Sad_Micro_02_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Lift_Sad_Micro_02_WM_18FE9C92.wem</Path>
-					<PrefetchSize>1864</PrefetchSize>
-				</File>
-				<File Id="557810698" Language="SFX">
-					<ShortName>en_us_avs_system_prompt_error_offline_not_connected_to_internet.wav</ShortName>
-					<Path>SFX\en_us_avs_system_prompt_error_offline_not_connected_to_internet_18FE9C92.wem</Path>
 					<PrefetchSize>1864</PrefetchSize>
 				</File>
 				<File Id="557883551" Language="SFX">
@@ -7332,11 +7085,6 @@
 					<Path>SFX\Robot_Vic_Sfx__Lift_Frustrated_Long_05_WM_18FE9C92.wem</Path>
 					<PrefetchSize>1864</PrefetchSize>
 				</File>
-				<File Id="672491669" Language="SFX">
-					<ShortName>En_Uk_Avs_System_Prompt_Error_Offline_Not_Registered.wav</ShortName>
-					<Path>SFX\En_Uk_Avs_System_Prompt_Error_Offline_Not_Registered_18FE9C92.wem</Path>
-					<PrefetchSize>1864</PrefetchSize>
-				</File>
 				<File Id="672523313" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Holiday_Lights_Build_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Holiday_Lights_Build_WM_18FE9C92.wem</Path>
@@ -7420,11 +7168,6 @@
 				<File Id="692693565" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Head_Curious_Micro_08_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Head_Curious_Micro_08_WM_11DFCDB4.wem</Path>
-					<PrefetchSize>1864</PrefetchSize>
-				</File>
-				<File Id="693349085" Language="SFX">
-					<ShortName>Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound.wav</ShortName>
-					<Path>SFX\Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound_18FE9C92.wem</Path>
 					<PrefetchSize>1864</PrefetchSize>
 				</File>
 				<File Id="694133480" Language="SFX">
@@ -7701,11 +7444,6 @@
 					<ShortName>Robot_Vic_Sfx__Head_Sad_Long_07_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Head_Sad_Long_07_WM_18FE9C92.wem</Path>
 				</File>
-				<File Id="771240503" Language="SFX">
-					<ShortName>Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Connected.wav</ShortName>
-					<Path>SFX\Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Connected_18FE9C92.wem</Path>
-					<PrefetchSize>1864</PrefetchSize>
-				</File>
 				<File Id="771839792" Language="SFX">
 					<ShortName>Vic_Robot_Sfx_Lift_High_Petting_Level_02_02_48k_WM.wav</ShortName>
 					<Path>SFX\Vic_Robot_Sfx_Lift_High_Petting_Level_02_02_48k_WM_18FE9C92.wem</Path>
@@ -7796,11 +7534,6 @@
 					<ShortName>Robot_Vic_Sfx__Head_Angry_Micro_05_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Head_Angry_Micro_05_WM_C75709FA.wem</Path>
 				</File>
-				<File Id="798725762" Language="SFX">
-					<ShortName>Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing.wav</ShortName>
-					<Path>SFX\Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing_18FE9C92.wem</Path>
-					<PrefetchSize>1864</PrefetchSize>
-				</File>
 				<File Id="800964721" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Lift_Curious_Micro_10_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Lift_Curious_Micro_10_WM_18FE9C92.wem</Path>
@@ -7823,11 +7556,6 @@
 				<File Id="802443285" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Head_Neutral_Micro_08_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Head_Neutral_Micro_08_WM_ADF2E49F.wem</Path>
-				</File>
-				<File Id="804950849" Language="SFX">
-					<ShortName>Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01.wav</ShortName>
-					<Path>SFX\Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01_18FE9C92.wem</Path>
-					<PrefetchSize>1864</PrefetchSize>
 				</File>
 				<File Id="805423319" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Holiday_Confetti_Build_WM.wav</ShortName>
@@ -7872,11 +7600,6 @@
 				<File Id="814123033" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Emote_Weather_Windy_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Emote_Weather_Windy_WM_18FE9C92.wem</Path>
-					<PrefetchSize>1864</PrefetchSize>
-				</File>
-				<File Id="815558874" Language="SFX">
-					<ShortName>En_Uk_Avs_System_Prompt_Error_Offline_Not_Connected_To_Internet.wav</ShortName>
-					<Path>SFX\En_Uk_Avs_System_Prompt_Error_Offline_Not_Connected_To_Internet_18FE9C92.wem</Path>
 					<PrefetchSize>1864</PrefetchSize>
 				</File>
 				<File Id="820297470" Language="SFX">
@@ -8133,11 +7856,6 @@
 					<Path>SFX\Robot_Vic_Sfx__Lift_Neutral_Micro_05_WM_18FE9C92.wem</Path>
 					<PrefetchSize>1864</PrefetchSize>
 				</File>
-				<File Id="885518248" Language="SFX">
-					<ShortName>En_Au_Avs_System_Prompt_Error_Offline_Not_Connected_To_Service_Else.wav</ShortName>
-					<Path>SFX\En_Au_Avs_System_Prompt_Error_Offline_Not_Connected_To_Service_Else_18FE9C92.wem</Path>
-					<PrefetchSize>1864</PrefetchSize>
-				</File>
 				<File Id="886620625" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Head_Curious_Long_10_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Head_Curious_Long_10_WM_B3739C33.wem</Path>
@@ -8274,11 +7992,6 @@
 				<File Id="921551433" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Head_Angry_Long_09_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Head_Angry_Long_09_WM_18FE9C92.wem</Path>
-				</File>
-				<File Id="921668592" Language="SFX">
-					<ShortName>Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_01.wav</ShortName>
-					<Path>SFX\Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_01_18FE9C92.wem</Path>
-					<PrefetchSize>1864</PrefetchSize>
 				</File>
 				<File Id="921863983" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Weather_Stars_WM.wav</ShortName>
@@ -8506,11 +8219,6 @@
 					<Path>SFX\Robot_Vic_Sfx__Low_Light_Charging_2_Start_WM_18FE9C92.wem</Path>
 					<PrefetchSize>1864</PrefetchSize>
 				</File>
-				<File Id="967572836" Language="SFX">
-					<ShortName>En_Uk_Avs_System_Prompt_Error_Offline_Lost_Connection.wav</ShortName>
-					<Path>SFX\En_Uk_Avs_System_Prompt_Error_Offline_Lost_Connection_7ACD883A.wem</Path>
-					<PrefetchSize>1864</PrefetchSize>
-				</File>
 				<File Id="967700349" Language="English(US)">
 					<ShortName>Robot_Vo__Shared_Angry_Muttering_19_WM.wav</ShortName>
 					<Path>Voices\English(US)\Robot_Vo__Shared_Angry_Muttering_19_WM_BC92AD9E.wem</Path>
@@ -8548,11 +8256,6 @@
 				<File Id="972493726" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Head_Happy_Micro_01_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__Head_Happy_Micro_01_WM_0F66D131.wem</Path>
-				</File>
-				<File Id="973934898" Language="SFX">
-					<ShortName>Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02.wav</ShortName>
-					<Path>SFX\Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02_18FE9C92.wem</Path>
-					<PrefetchSize>1864</PrefetchSize>
 				</File>
 				<File Id="975812487" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__Emote_Greeting_Goodnight_03_WM.wav</ShortName>
@@ -8951,11 +8654,6 @@
 				<File Id="1067599833" Language="SFX">
 					<ShortName>Robot_Vic_Sfx__No_Wifi_Icon_WM.wav</ShortName>
 					<Path>SFX\Robot_Vic_Sfx__No_Wifi_Icon_WM_18FE9C92.wem</Path>
-					<PrefetchSize>1864</PrefetchSize>
-				</File>
-				<File Id="1067902202" Language="SFX">
-					<ShortName>en_us_avs_system_prompt_error_offline_not_connected_to_service_else.wav</ShortName>
-					<Path>SFX\en_us_avs_system_prompt_error_offline_not_connected_to_service_else_18FE9C92.wem</Path>
 					<PrefetchSize>1864</PrefetchSize>
 				</File>
 				<File Id="1068878282" Language="SFX">

@@ -326,12 +326,6 @@
     "Path": "SFX\\Robot_Vic_Sfx__Tread_Surprised_Long_03_WM_18FE9C92.wem"
    },
    {
-    "Id": "40446947",
-    "Language": "SFX",
-    "ShortName": "Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_03.wav",
-    "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_03_45A4862A.wem"
-   },
-   {
     "Id": "41118270",
     "Language": "SFX",
     "ShortName": "Robot_Vic_Sfx__Scrn_Curious_Short_04_WM.wav",
@@ -1310,12 +1304,6 @@
     "Path": "SFX\\Robot_Vic_Sfx__Head_Curious_Short_10_WM_18FE9C92.wem"
    },
    {
-    "Id": "191172541",
-    "Language": "SFX",
-    "ShortName": "Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02_Short.wav",
-    "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02_Short_18FE9C92.wem"
-   },
-   {
     "Id": "192672482",
     "Language": "SFX",
     "ShortName": "Robot_Vic_Sfx__Scrn_Sad_Long_02_WM.wav",
@@ -1634,12 +1622,6 @@
     "Path": "SFX\\Robot_Vic_Sfx__Knowledge_Graph_Searching_Loop_Start_WM_18FE9C92.wem"
    },
    {
-    "Id": "237790303",
-    "Language": "SFX",
-    "ShortName": "en_us_avs_system_prompt_error_offline_lost_connection.wav",
-    "Path": "SFX\\en_us_avs_system_prompt_error_offline_lost_connection_E107B17A.wem"
-   },
-   {
     "Id": "239341284",
     "Language": "SFX",
     "ShortName": "Robot_Vic_Sfx__Scrn_Neutral_03_WM.wav",
@@ -1680,12 +1662,6 @@
     "Language": "SFX",
     "ShortName": "Robot_Vic_Sfx__Lift_Neutral_Short_04_WM.wav",
     "Path": "SFX\\Robot_Vic_Sfx__Lift_Neutral_Short_04_WM_18FE9C92.wem"
-   },
-   {
-    "Id": "247820993",
-    "Language": "SFX",
-    "ShortName": "En_Uk_Avs_System_Prompt_Error_Cannot_Play_Song.wav",
-    "Path": "SFX\\En_Uk_Avs_System_Prompt_Error_Cannot_Play_Song_18FE9C92.wem"
    },
    {
     "Id": "247835548",
@@ -1988,18 +1964,6 @@
     "Path": "SFX\\Robot_Vic_Sfx__Lift_End_Click_03_WM_18FE9C92.wem"
    },
    {
-    "Id": "290050951",
-    "Language": "SFX",
-    "ShortName": "Robot_Vic_Sfx__Dsp_Loop_Off_WM.wav",
-    "Path": "SFX\\Robot_Vic_Sfx__Dsp_Loop_Off_WM_727FBCB9.wem"
-   },
-   {
-    "Id": "291133127",
-    "Language": "SFX",
-    "ShortName": "En_Uk_Avs_System_Prompt_Error_Offline_Not_Connected_To_Service_Else.wav",
-    "Path": "SFX\\En_Uk_Avs_System_Prompt_Error_Offline_Not_Connected_To_Service_Else_18FE9C92.wem"
-   },
-   {
     "Id": "293006644",
     "Language": "SFX",
     "ShortName": "Robot_Vic_Sfx__Tread_Happy_Long_01_WM.wav",
@@ -2136,12 +2100,6 @@
     "Language": "SFX",
     "ShortName": "Robot_Vic_Sfx__Scrn_Neutral_02_WM.wav",
     "Path": "SFX\\Robot_Vic_Sfx__Scrn_Neutral_02_WM_18FE9C92.wem"
-   },
-   {
-    "Id": "321168154",
-    "Language": "SFX",
-    "ShortName": "Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing_Touch.wav",
-    "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing_Touch_18FE9C92.wem"
    },
    {
     "Id": "321233396",
@@ -2288,12 +2246,6 @@
     "Path": "SFX\\Robot_Vic_Sfx__Lift_Curious_Long_03_WM_18FE9C92.wem"
    },
    {
-    "Id": "354457250",
-    "Language": "SFX",
-    "ShortName": "En_Us_Avs_System_Prompt_Error_Cannot_Play_Song.wav",
-    "Path": "SFX\\En_Us_Avs_System_Prompt_Error_Cannot_Play_Song_18FE9C92.wem"
-   },
-   {
     "Id": "355588167",
     "Language": "SFX",
     "ShortName": "Robot_Vic_Sfx__Lift_Happy_Long_06_WM.wav",
@@ -2340,12 +2292,6 @@
     "Language": "SFX",
     "ShortName": "Robot_Vic_Sfx__Emote_Greeting_Goodnight_Sleep_03_WM.wav",
     "Path": "SFX\\Robot_Vic_Sfx__Emote_Greeting_Goodnight_Sleep_03_WM_18FE9C92.wem"
-   },
-   {
-    "Id": "363871174",
-    "Language": "SFX",
-    "ShortName": "En_Au_Avs_System_Prompt_Error_Cannot_Play_Song.wav",
-    "Path": "SFX\\En_Au_Avs_System_Prompt_Error_Cannot_Play_Song_18FE9C92.wem"
    },
    {
     "Id": "369664963",
@@ -2438,12 +2384,6 @@
     "Path": "SFX\\Robot_Vic_Sfx__Scrn_Happy_02_WM_18FE9C92.wem"
    },
    {
-    "Id": "384248499",
-    "Language": "SFX",
-    "ShortName": "en_us_avs_system_prompt_error_offline_not_registered.wav",
-    "Path": "SFX\\en_us_avs_system_prompt_error_offline_not_registered_18FE9C92.wem"
-   },
-   {
     "Id": "385451478",
     "Language": "SFX",
     "ShortName": "Robot_Vic_Sfx__Lift_Curious_Short_09_WM.wav",
@@ -2498,12 +2438,6 @@
     "Path": "SFX\\Robot_Vic_Sfx__Camera_Flash_WM_18FE9C92.wem"
    },
    {
-    "Id": "390975124",
-    "Language": "SFX",
-    "ShortName": "En_Au_Avs_System_Prompt_Error_Offline_Not_Connected_To_Internet.wav",
-    "Path": "SFX\\En_Au_Avs_System_Prompt_Error_Offline_Not_Connected_To_Internet_18FE9C92.wem"
-   },
-   {
     "Id": "392222669",
     "Language": "SFX",
     "ShortName": "Robot_Vic_Sfx__Scrn_Surprised_Long_03_WM.wav",
@@ -2514,12 +2448,6 @@
     "Language": "SFX",
     "ShortName": "Robot_Vic_Sfx__Snowglobe_Chime_Loop_Slow_WM.wav",
     "Path": "SFX\\Robot_Vic_Sfx__Snowglobe_Chime_Loop_Slow_WM_6B7025EC.wem"
-   },
-   {
-    "Id": "397869776",
-    "Language": "SFX",
-    "ShortName": "Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Disconnected.wav",
-    "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Disconnected_18FE9C92.wem"
    },
    {
     "Id": "398319987",
@@ -2888,12 +2816,6 @@
     "Path": "SFX\\Robot_Vic_Sfx__Wake_Word_Success_Processing_WM_18FE9C92.wem"
    },
    {
-    "Id": "462646033",
-    "Language": "SFX",
-    "ShortName": "Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01_Short.wav",
-    "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01_Short_18FE9C92.wem"
-   },
-   {
     "Id": "463877779",
     "Language": "SFX",
     "ShortName": "Robot_Vic_Sfx__Scrn_Surprised_Short_04_WM.wav",
@@ -2940,12 +2862,6 @@
     "Language": "SFX",
     "ShortName": "Robot_Vic_Sfx__Lift_Curious_Short_06_WM.wav",
     "Path": "SFX\\Robot_Vic_Sfx__Lift_Curious_Short_06_WM_18FE9C92.wem"
-   },
-   {
-    "Id": "471992505",
-    "Language": "SFX",
-    "ShortName": "En_Au_Avs_System_Prompt_Error_Offline_Not_Registered.wav",
-    "Path": "SFX\\En_Au_Avs_System_Prompt_Error_Offline_Not_Registered_18FE9C92.wem"
    },
    {
     "Id": "473161517",
@@ -3014,12 +2930,6 @@
     "Path": "SFX\\Robot_Vic_Sfx__Scrn_Angry_Long_02_WM_34D673F8.wem"
    },
    {
-    "Id": "484853542",
-    "Language": "SFX",
-    "ShortName": "En_Au_Avs_System_Prompt_Error_Offline_Lost_Connection.wav",
-    "Path": "SFX\\En_Au_Avs_System_Prompt_Error_Offline_Lost_Connection_39577E40.wem"
-   },
-   {
     "Id": "485036909",
     "Language": "SFX",
     "ShortName": "Robot_Vic_Sfx__Power_On_Crooked_WM.wav",
@@ -3036,12 +2946,6 @@
     "Language": "SFX",
     "ShortName": "Robot_Vic_Sfx__Scrn_Angry_03_WM.wav",
     "Path": "SFX\\Robot_Vic_Sfx__Scrn_Angry_03_WM_BC92AD9E.wem"
-   },
-   {
-    "Id": "487935627",
-    "Language": "SFX",
-    "ShortName": "Robot_Vic_Sfx__Timer_Set_WM.wav",
-    "Path": "SFX\\Robot_Vic_Sfx__Timer_Set_WM_75863587.wem"
    },
    {
     "Id": "488485103",
@@ -3194,12 +3098,6 @@
     "Path": "SFX\\Robot_Vic_Sfx__Head_Curious_Long_08_WM_C0D8B04C.wem"
    },
    {
-    "Id": "536768976",
-    "Language": "SFX",
-    "ShortName": "Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound_Touch.wav",
-    "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound_Touch_18FE9C92.wem"
-   },
-   {
     "Id": "537357337",
     "Language": "SFX",
     "ShortName": "Robot_Vic_Sfx__Head_Curious_Micro_02_WM.wav",
@@ -3296,12 +3194,6 @@
     "Path": "Voices\\English(US)\\Robot_Vo__Shared_Curious_Mutter_15_WM_BC92AD9E.wem"
    },
    {
-    "Id": "552855875",
-    "Language": "SFX",
-    "ShortName": "Robot_Vic_Alexa__Sfx_Sml_Utility_500ms_Blank.wav",
-    "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_Utility_500ms_Blank_18FE9C92.wem"
-   },
-   {
     "Id": "554114233",
     "Language": "SFX",
     "ShortName": "Robot_Vic_Sfx__Emote_Curious_Short_02_WM.wav",
@@ -3330,12 +3222,6 @@
     "Language": "SFX",
     "ShortName": "Robot_Vic_Sfx__Lift_Sad_Micro_02_WM.wav",
     "Path": "SFX\\Robot_Vic_Sfx__Lift_Sad_Micro_02_WM_18FE9C92.wem"
-   },
-   {
-    "Id": "557810698",
-    "Language": "SFX",
-    "ShortName": "en_us_avs_system_prompt_error_offline_not_connected_to_internet.wav",
-    "Path": "SFX\\en_us_avs_system_prompt_error_offline_not_connected_to_internet_18FE9C92.wem"
    },
    {
     "Id": "557883551",
@@ -3872,12 +3758,6 @@
     "Path": "SFX\\Robot_Vic_Sfx__Lift_Frustrated_Long_05_WM_18FE9C92.wem"
    },
    {
-    "Id": "672491669",
-    "Language": "SFX",
-    "ShortName": "En_Uk_Avs_System_Prompt_Error_Offline_Not_Registered.wav",
-    "Path": "SFX\\En_Uk_Avs_System_Prompt_Error_Offline_Not_Registered_18FE9C92.wem"
-   },
-   {
     "Id": "672523313",
     "Language": "SFX",
     "ShortName": "Robot_Vic_Sfx__Holiday_Lights_Build_WM.wav",
@@ -3966,12 +3846,6 @@
     "Language": "SFX",
     "ShortName": "Robot_Vic_Sfx__Head_Curious_Micro_08_WM.wav",
     "Path": "SFX\\Robot_Vic_Sfx__Head_Curious_Micro_08_WM_11DFCDB4.wem"
-   },
-   {
-    "Id": "693349085",
-    "Language": "SFX",
-    "ShortName": "Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound.wav",
-    "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound_18FE9C92.wem"
    },
    {
     "Id": "694133480",
@@ -4286,12 +4160,6 @@
     "Path": "SFX\\Robot_Vic_Sfx__Holiday_Confetti_Explode_WM_18FE9C92.wem"
    },
    {
-    "Id": "771240503",
-    "Language": "SFX",
-    "ShortName": "Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Connected.wav",
-    "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Connected_18FE9C92.wem"
-   },
-   {
     "Id": "771839792",
     "Language": "SFX",
     "ShortName": "Vic_Robot_Sfx_Lift_High_Petting_Level_02_02_48k_WM.wav",
@@ -4388,12 +4256,6 @@
     "Path": "SFX\\Robot_Vic_Sfx__Lift_Frustrated_Micro_01_WM_18FE9C92.wem"
    },
    {
-    "Id": "798725762",
-    "Language": "SFX",
-    "ShortName": "Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing.wav",
-    "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing_18FE9C92.wem"
-   },
-   {
     "Id": "798994491",
     "Language": "SFX",
     "ShortName": "Robot_Vic_Sfx__Timer_Beep_WM.wav",
@@ -4422,12 +4284,6 @@
     "Language": "SFX",
     "ShortName": "Robot_Vic_Sfx__Lift_Curious_Short_07_WM.wav",
     "Path": "SFX\\Robot_Vic_Sfx__Lift_Curious_Short_07_WM_18FE9C92.wem"
-   },
-   {
-    "Id": "804950849",
-    "Language": "SFX",
-    "ShortName": "Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01.wav",
-    "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01_18FE9C92.wem"
    },
    {
     "Id": "805423319",
@@ -4464,12 +4320,6 @@
     "Language": "SFX",
     "ShortName": "Robot_Vic_Sfx__Emote_Weather_Windy_WM.wav",
     "Path": "SFX\\Robot_Vic_Sfx__Emote_Weather_Windy_WM_18FE9C92.wem"
-   },
-   {
-    "Id": "815558874",
-    "Language": "SFX",
-    "ShortName": "En_Uk_Avs_System_Prompt_Error_Offline_Not_Connected_To_Internet.wav",
-    "Path": "SFX\\En_Uk_Avs_System_Prompt_Error_Offline_Not_Connected_To_Internet_18FE9C92.wem"
    },
    {
     "Id": "817918248",
@@ -4706,12 +4556,6 @@
     "Path": "SFX\\Robot_Vic_Sfx__Lift_Neutral_Micro_05_WM_18FE9C92.wem"
    },
    {
-    "Id": "885518248",
-    "Language": "SFX",
-    "ShortName": "En_Au_Avs_System_Prompt_Error_Offline_Not_Connected_To_Service_Else.wav",
-    "Path": "SFX\\En_Au_Avs_System_Prompt_Error_Offline_Not_Connected_To_Service_Else_18FE9C92.wem"
-   },
-   {
     "Id": "886620625",
     "Language": "SFX",
     "ShortName": "Robot_Vic_Sfx__Head_Curious_Long_10_WM.wav",
@@ -4878,12 +4722,6 @@
     "Language": "SFX",
     "ShortName": "Robot_Vic_Sfx__Lift_Angry_Micro_03_WM.wav",
     "Path": "SFX\\Robot_Vic_Sfx__Lift_Angry_Micro_03_WM_18FE9C92.wem"
-   },
-   {
-    "Id": "921668592",
-    "Language": "SFX",
-    "ShortName": "Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_01.wav",
-    "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_01_18FE9C92.wem"
    },
    {
     "Id": "921863983",
@@ -5102,12 +4940,6 @@
     "Path": "SFX\\Robot_Vic_Sfx__Low_Light_Charging_2_Start_WM_18FE9C92.wem"
    },
    {
-    "Id": "967572836",
-    "Language": "SFX",
-    "ShortName": "En_Uk_Avs_System_Prompt_Error_Offline_Lost_Connection.wav",
-    "Path": "SFX\\En_Uk_Avs_System_Prompt_Error_Offline_Lost_Connection_7ACD883A.wem"
-   },
-   {
     "Id": "967700349",
     "Language": "English(US)",
     "ShortName": "Robot_Vo__Shared_Angry_Muttering_19_WM.wav",
@@ -5142,12 +4974,6 @@
     "Language": "SFX",
     "ShortName": "Robot_Vic_Sfx__Lift_Excited_Short_08_WM.wav",
     "Path": "SFX\\Robot_Vic_Sfx__Lift_Excited_Short_08_WM_18FE9C92.wem"
-   },
-   {
-    "Id": "973934898",
-    "Language": "SFX",
-    "ShortName": "Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02.wav",
-    "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02_18FE9C92.wem"
    },
    {
     "Id": "974718992",
@@ -5540,12 +5366,6 @@
     "Path": "SFX\\Robot_Vic_Sfx__No_Wifi_Icon_WM_18FE9C92.wem"
    },
    {
-    "Id": "1067902202",
-    "Language": "SFX",
-    "ShortName": "en_us_avs_system_prompt_error_offline_not_connected_to_service_else.wav",
-    "Path": "SFX\\en_us_avs_system_prompt_error_offline_not_connected_to_service_else_18FE9C92.wem"
-   },
-   {
     "Id": "1068878282",
     "Language": "SFX",
     "ShortName": "Robot_Vic_Sfx__Emote_Greeting_Hello_04_WM.wav",
@@ -5908,195 +5728,6 @@
       "DurationType": "Unknown"
      },
      {
-      "Id": "1721825381",
-      "Name": "Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Cannot_Play_Song",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Standard\\Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Cannot_Play_Song",
-      "GUID": "{A842FEE1-058E-4286-9107-771271BE39D8}",
-      "DurationType": "OneShot",
-      "DurationMin": "1.821500",
-      "DurationMax": "1.896145"
-     },
-     {
-      "Id": "2347545436",
-      "Name": "Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Offline_Lost_Connection",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Standard\\Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Offline_Lost_Connection",
-      "GUID": "{F03AA331-31CA-43FB-BB95-7B6C9BAB48E5}",
-      "DurationType": "OneShot",
-      "DurationMin": "2.473958",
-      "DurationMax": "2.583750"
-     },
-     {
-      "Id": "2960318302",
-      "Name": "Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Offline_Not_Connected_To_Internet",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Standard\\Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Offline_Not_Connected_To_Internet",
-      "GUID": "{E9AEE511-ACC7-4EB8-A78C-038CEC0B743D}",
-      "DurationType": "OneShot",
-      "DurationMin": "5.377958",
-      "DurationMax": "5.520000"
-     },
-     {
-      "Id": "1248646962",
-      "Name": "Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Offline_Not_Connected_To_Service_Else",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Standard\\Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Offline_Not_Connected_To_Service_Else",
-      "GUID": "{EC7F2D59-6CBE-41E9-B32C-415B0331AD7F}",
-      "DurationType": "OneShot",
-      "DurationMin": "4.417958",
-      "DurationMax": "5.112000"
-     },
-     {
-      "Id": "2172739081",
-      "Name": "Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Offline_Not_Registered",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Standard\\Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Offline_Not_Registered",
-      "GUID": "{9A967C32-E46D-465B-B90F-40FE2217FD55}",
-      "DurationType": "OneShot",
-      "DurationMin": "4.225958",
-      "DurationMax": "4.392000"
-     },
-     {
-      "Id": "2688639192",
-      "Name": "Play__Robot_Vic_Alexa__External_Alerts_Pause",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Plugin_Pause_Unpause\\Play__Robot_Vic_Alexa__External_Alerts_Pause",
-      "GUID": "{F0BE141B-670B-4365-BB52-3D6415F3D7FD}",
-      "MaxAttenuation": "0.000000",
-      "DurationType": "OneShot",
-      "DurationMin": "0.000000",
-      "DurationMax": "0.000000"
-     },
-     {
-      "Id": "1768349824",
-      "Name": "Play__Robot_Vic_Alexa__External_Alerts_Play",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Play__Robot_Vic_Alexa__External_Alerts_Play",
-      "GUID": "{0A92A260-07CB-43A3-9076-6D8EEFBD3DA6}",
-      "DurationType": "Unknown"
-     },
-     {
-      "Id": "2869910227",
-      "Name": "Play__Robot_Vic_Alexa__External_Alerts_Resume",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Plugin_Pause_Unpause\\Play__Robot_Vic_Alexa__External_Alerts_Resume",
-      "GUID": "{F246B01B-6A31-4BB1-A40F-D2424CA3383F}",
-      "MaxAttenuation": "0.000000",
-      "DurationType": "OneShot",
-      "DurationMin": "0.000000",
-      "DurationMax": "0.000000"
-     },
-     {
-      "Id": "3478768817",
-      "Name": "Play__Robot_Vic_Alexa__External_Media_Pause",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Plugin_Pause_Unpause\\Play__Robot_Vic_Alexa__External_Media_Pause",
-      "GUID": "{24C69C2C-AE83-4004-9156-4F7300FD8393}",
-      "MaxAttenuation": "0.000000",
-      "DurationType": "OneShot",
-      "DurationMin": "0.000000",
-      "DurationMax": "0.000000"
-     },
-     {
-      "Id": "857094875",
-      "Name": "Play__Robot_Vic_Alexa__External_Media_Play",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Play__Robot_Vic_Alexa__External_Media_Play",
-      "GUID": "{B905CB18-26DA-4804-943A-BDF4F2C6465C}",
-      "DurationType": "Unknown"
-     },
-     {
-      "Id": "94934096",
-      "Name": "Play__Robot_Vic_Alexa__External_Media_Resume",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Plugin_Pause_Unpause\\Play__Robot_Vic_Alexa__External_Media_Resume",
-      "GUID": "{E2B6D56B-4579-4CB2-93A7-BA00717E0A27}",
-      "MaxAttenuation": "0.000000",
-      "DurationType": "OneShot",
-      "DurationMin": "0.000000",
-      "DurationMax": "0.000000"
-     },
-     {
-      "Id": "2821049893",
-      "Name": "Play__Robot_Vic_Alexa__External_Notifications_Pause",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Plugin_Pause_Unpause\\Play__Robot_Vic_Alexa__External_Notifications_Pause",
-      "GUID": "{6B24D351-DEE5-4294-943A-29E25DB820B3}",
-      "MaxAttenuation": "0.000000",
-      "DurationType": "OneShot",
-      "DurationMin": "0.000000",
-      "DurationMax": "0.000000"
-     },
-     {
-      "Id": "3096506751",
-      "Name": "Play__Robot_Vic_Alexa__External_Notifications_Play",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Play__Robot_Vic_Alexa__External_Notifications_Play",
-      "GUID": "{4402CDF5-B97F-41CB-9F9C-39B530974019}",
-      "DurationType": "Unknown"
-     },
-     {
-      "Id": "4266515628",
-      "Name": "Play__Robot_Vic_Alexa__External_Notifications_Resume",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Plugin_Pause_Unpause\\Play__Robot_Vic_Alexa__External_Notifications_Resume",
-      "GUID": "{DABC3257-854D-41F0-A00A-F26C668FD080}",
-      "MaxAttenuation": "0.000000",
-      "DurationType": "OneShot",
-      "DurationMin": "0.000000",
-      "DurationMax": "0.000000"
-     },
-     {
-      "Id": "1040115983",
-      "Name": "Play__Robot_Vic_Alexa__External_Voice_Pause",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Plugin_Pause_Unpause\\Play__Robot_Vic_Alexa__External_Voice_Pause",
-      "GUID": "{F3DE9B49-BC68-45E5-9735-0A3E085E77D2}",
-      "MaxAttenuation": "0.000000",
-      "DurationType": "OneShot",
-      "DurationMin": "0.000000",
-      "DurationMax": "0.000000"
-     },
-     {
-      "Id": "1439924065",
-      "Name": "Play__Robot_Vic_Alexa__External_Voice_Play",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Play__Robot_Vic_Alexa__External_Voice_Play",
-      "GUID": "{863704C5-191C-4555-858C-0A3EE4266CC9}",
-      "DurationType": "Unknown"
-     },
-     {
-      "Id": "3149295678",
-      "Name": "Play__Robot_Vic_Alexa__External_Voice_Resume",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Plugin_Pause_Unpause\\Play__Robot_Vic_Alexa__External_Voice_Resume",
-      "GUID": "{2A63F4CE-0BEE-4AE7-B865-E25F76445B49}",
-      "MaxAttenuation": "0.000000",
-      "DurationType": "OneShot",
-      "DurationMin": "0.000000",
-      "DurationMax": "0.000000"
-     },
-     {
-      "Id": "1345769624",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_01",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_01",
-      "GUID": "{58D51F80-5D0C-4554-A209-EA27085CEE7D}",
-      "DurationType": "OneShot",
-      "DurationMin": "1.428980",
-      "DurationMax": "1.428980"
-     },
-     {
-      "Id": "1345769626",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_03",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_03",
-      "GUID": "{720A7328-4B62-487E-960A-1525708F53E4}",
-      "DurationType": "OneShot",
-      "DurationMin": "1.764989",
-      "DurationMax": "1.764989"
-     },
-     {
-      "Id": "1824844463",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Connected",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Connected",
-      "GUID": "{A707744B-0C6C-4829-B040-B7427BCF5653}",
-      "DurationType": "OneShot",
-      "DurationMin": "1.356984",
-      "DurationMax": "1.356984"
-     },
-     {
-      "Id": "815245339",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Disconnected",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Disconnected",
-      "GUID": "{32D0E874-7F85-48A5-A7B9-DD006E4E6D93}",
-      "DurationType": "OneShot",
-      "DurationMin": "1.260998",
-      "DurationMax": "1.260998"
-     },
-     {
       "Id": "1150286419",
       "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_State_Privacy_Mode_Off",
       "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_State_Privacy_Mode_Off",
@@ -6113,87 +5744,6 @@
       "DurationType": "OneShot",
       "DurationMin": "0.350000",
       "DurationMax": "0.350000"
-     },
-     {
-      "Id": "219117156",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01",
-      "GUID": "{299D981C-80A0-4C7C-9FCD-B8F7E0774565}",
-      "DurationType": "OneShot",
-      "DurationMin": "6.060998",
-      "DurationMax": "6.060998"
-     },
-     {
-      "Id": "1818400219",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01_Short",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01_Short",
-      "GUID": "{11F1F427-0E27-41E7-BD99-D2339E11E6D1}",
-      "DurationType": "OneShot",
-      "DurationMin": "2.000476",
-      "DurationMax": "2.000476"
-     },
-     {
-      "Id": "219117159",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02",
-      "GUID": "{2AF616D1-FCFB-4D8E-B4DC-27ED347FC37F}",
-      "DurationType": "OneShot",
-      "DurationMin": "6.060998",
-      "DurationMax": "6.060998"
-     },
-     {
-      "Id": "2441768920",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02_Short",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02_Short",
-      "GUID": "{DB3FFC97-9036-4210-A794-5CA29D0BF414}",
-      "DurationType": "OneShot",
-      "DurationMin": "2.000000",
-      "DurationMax": "2.000000"
-     },
-     {
-      "Id": "307430215",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing",
-      "GUID": "{1E23D501-16E7-4BCF-9F0F-EE2E0F7145A8}",
-      "DurationType": "OneShot",
-      "DurationMin": "0.700000",
-      "DurationMax": "0.700000"
-     },
-     {
-      "Id": "2725306379",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing_Touch",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing_Touch",
-      "GUID": "{7817BDE5-E278-4B88-A5E1-1E4725AC73C8}",
-      "DurationType": "OneShot",
-      "DurationMin": "0.700000",
-      "DurationMax": "0.700000"
-     },
-     {
-      "Id": "1370162399",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound",
-      "GUID": "{0EA377D0-A0E5-425A-8397-4D7427B2C663}",
-      "DurationType": "OneShot",
-      "DurationMin": "0.471950",
-      "DurationMax": "0.471950"
-     },
-     {
-      "Id": "1028223059",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound_Touch",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound_Touch",
-      "GUID": "{9DA23A0C-646C-4778-A565-99ACF4B0FC4F}",
-      "DurationType": "OneShot",
-      "DurationMin": "0.471950",
-      "DurationMax": "0.471950"
-     },
-     {
-      "Id": "4035154116",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_Utility_500ms_Blank",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_Utility_500ms_Blank",
-      "GUID": "{F8EBB6AC-64AB-4A4E-A771-A3C32D3ED38E}",
-      "DurationType": "OneShot",
-      "DurationMin": "0.500000",
-      "DurationMax": "0.500000"
      },
      {
       "Id": "3575715931",
@@ -6274,24 +5824,6 @@
       "DurationType": "OneShot",
       "DurationMin": "0.000000",
       "DurationMax": "0.000000"
-     },
-     {
-      "Id": "652872314",
-      "Name": "Play__Robot_Vic_Sfx__Alexa_Display_Off",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Sfx\\Robot_Vic_Sfx__Misc\\Robot_Vic_Sfx_Alexa_Misc\\Play__Robot_Vic_Sfx__Alexa_Display_Off",
-      "GUID": "{E970F1EC-FB44-4CCF-9C75-0E273E4BBAC7}",
-      "DurationType": "OneShot",
-      "DurationMin": "0.692286",
-      "DurationMax": "0.692286"
-     },
-     {
-      "Id": "2943586044",
-      "Name": "Play__Robot_Vic_Sfx__Alexa_Display_On",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Sfx\\Robot_Vic_Sfx__Misc\\Robot_Vic_Sfx_Alexa_Misc\\Play__Robot_Vic_Sfx__Alexa_Display_On",
-      "GUID": "{5F7B0A1C-3432-4D02-9EB6-4FBEC46B7913}",
-      "DurationType": "OneShot",
-      "DurationMin": "0.644542",
-      "DurationMax": "0.644542"
      },
      {
       "Id": "1135332675",
@@ -10162,9 +9694,6 @@
       "Id": "39491202"
      },
      {
-      "Id": "40446947"
-     },
-     {
       "Id": "41118270"
      },
      {
@@ -10597,9 +10126,6 @@
       "Id": "190575510"
      },
      {
-      "Id": "191172541"
-     },
-     {
       "Id": "192672482"
      },
      {
@@ -10738,9 +10264,6 @@
       "Id": "236539388"
      },
      {
-      "Id": "237790303"
-     },
-     {
       "Id": "239504915"
      },
      {
@@ -10754,9 +10277,6 @@
      },
      {
       "Id": "246669155"
-     },
-     {
-      "Id": "247820993"
      },
      {
       "Id": "247835548"
@@ -10897,12 +10417,6 @@
       "Id": "289708520"
      },
      {
-      "Id": "290050951"
-     },
-     {
-      "Id": "291133127"
-     },
-     {
       "Id": "293006644"
      },
      {
@@ -10958,9 +10472,6 @@
      },
      {
       "Id": "320748227"
-     },
-     {
-      "Id": "321168154"
      },
      {
       "Id": "321233396"
@@ -11029,9 +10540,6 @@
       "Id": "352943209"
      },
      {
-      "Id": "354457250"
-     },
-     {
       "Id": "355588167"
      },
      {
@@ -11051,9 +10559,6 @@
      },
      {
       "Id": "362362777"
-     },
-     {
-      "Id": "363871174"
      },
      {
       "Id": "369664963"
@@ -11101,9 +10606,6 @@
       "Id": "383623213"
      },
      {
-      "Id": "384248499"
-     },
-     {
       "Id": "385451478"
      },
      {
@@ -11131,16 +10633,10 @@
       "Id": "390571195"
      },
      {
-      "Id": "390975124"
-     },
-     {
       "Id": "392222669"
      },
      {
       "Id": "393881771"
-     },
-     {
-      "Id": "397869776"
      },
      {
       "Id": "398897657"
@@ -11305,9 +10801,6 @@
       "Id": "462482136"
      },
      {
-      "Id": "462646033"
-     },
-     {
       "Id": "463877779"
      },
      {
@@ -11330,9 +10823,6 @@
      },
      {
       "Id": "470869941"
-     },
-     {
-      "Id": "471992505"
      },
      {
       "Id": "473161517"
@@ -11362,16 +10852,10 @@
       "Id": "484291993"
      },
      {
-      "Id": "484853542"
-     },
-     {
       "Id": "485036909"
      },
      {
       "Id": "485395267"
-     },
-     {
-      "Id": "487935627"
      },
      {
       "Id": "488485103"
@@ -11437,9 +10921,6 @@
       "Id": "535381558"
      },
      {
-      "Id": "536768976"
-     },
-     {
       "Id": "537357337"
      },
      {
@@ -11473,9 +10954,6 @@
       "Id": "552072377"
      },
      {
-      "Id": "552855875"
-     },
-     {
       "Id": "554114233"
      },
      {
@@ -11489,9 +10967,6 @@
      },
      {
       "Id": "556614505"
-     },
-     {
-      "Id": "557810698"
      },
      {
       "Id": "557883551"
@@ -11737,9 +11212,6 @@
       "Id": "671442025"
      },
      {
-      "Id": "672491669"
-     },
-     {
       "Id": "672523313"
      },
      {
@@ -11780,9 +11252,6 @@
      },
      {
       "Id": "692693565"
-     },
-     {
-      "Id": "693349085"
      },
      {
       "Id": "694133480"
@@ -11914,9 +11383,6 @@
       "Id": "769117544"
      },
      {
-      "Id": "771240503"
-     },
-     {
       "Id": "771839792"
      },
      {
@@ -11962,9 +11428,6 @@
       "Id": "797069195"
      },
      {
-      "Id": "798725762"
-     },
-     {
       "Id": "798994491"
      },
      {
@@ -11975,9 +11438,6 @@
      },
      {
       "Id": "801498834"
-     },
-     {
-      "Id": "804950849"
      },
      {
       "Id": "805423319"
@@ -11993,9 +11453,6 @@
      },
      {
       "Id": "814123033"
-     },
-     {
-      "Id": "815558874"
      },
      {
       "Id": "820832547"
@@ -12091,9 +11548,6 @@
       "Id": "885348858"
      },
      {
-      "Id": "885518248"
-     },
-     {
       "Id": "886620625"
      },
      {
@@ -12167,9 +11621,6 @@
      },
      {
       "Id": "920315529"
-     },
-     {
-      "Id": "921668592"
      },
      {
       "Id": "921863983"
@@ -12274,9 +11725,6 @@
       "Id": "967408489"
      },
      {
-      "Id": "967572836"
-     },
-     {
       "Id": "967700349"
      },
      {
@@ -12293,9 +11741,6 @@
      },
      {
       "Id": "972160913"
-     },
-     {
-      "Id": "973934898"
      },
      {
       "Id": "974718992"
@@ -12482,9 +11927,6 @@
      },
      {
       "Id": "1067599833"
-     },
-     {
-      "Id": "1067902202"
      },
      {
       "Id": "1068878282"
@@ -12891,13 +12333,6 @@
       "ShortName": "Robot_Vic_Sfx__Tread_Surprised_Long_03_WM.wav",
       "Path": "SFX\\Robot_Vic_Sfx__Tread_Surprised_Long_03_WM_18FE9C92.wem",
       "PrefetchSize": "2764"
-     },
-     {
-      "Id": "40446947",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_03.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_03_45A4862A.wem",
-      "PrefetchSize": "1864"
      },
      {
       "Id": "41118270",
@@ -14159,13 +13594,6 @@
       "PrefetchSize": "1864"
      },
      {
-      "Id": "191172541",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02_Short.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02_Short_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
       "Id": "191356294",
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Head_Happy_Long_08_WM.wav",
@@ -14521,13 +13949,6 @@
       "PrefetchSize": "1864"
      },
      {
-      "Id": "237790303",
-      "Language": "SFX",
-      "ShortName": "en_us_avs_system_prompt_error_offline_lost_connection.wav",
-      "Path": "SFX\\en_us_avs_system_prompt_error_offline_lost_connection_E107B17A.wem",
-      "PrefetchSize": "1864"
-     },
-     {
       "Id": "239504915",
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Lift_Surprised_Short_06_WM.wav",
@@ -14566,13 +13987,6 @@
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Lift_Neutral_Short_04_WM.wav",
       "Path": "SFX\\Robot_Vic_Sfx__Lift_Neutral_Short_04_WM_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "247820993",
-      "Language": "SFX",
-      "ShortName": "En_Uk_Avs_System_Prompt_Error_Cannot_Play_Song.wav",
-      "Path": "SFX\\En_Uk_Avs_System_Prompt_Error_Cannot_Play_Song_18FE9C92.wem",
       "PrefetchSize": "1864"
      },
      {
@@ -14980,24 +14394,10 @@
       "Path": "SFX\\Robot_Vic_Sfx__Lift_End_Click_03_WM_18FE9C92.wem"
      },
      {
-      "Id": "290050951",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Sfx__Dsp_Loop_Off_WM.wav",
-      "Path": "SFX\\Robot_Vic_Sfx__Dsp_Loop_Off_WM_727FBCB9.wem",
-      "PrefetchSize": "2764"
-     },
-     {
       "Id": "290299520",
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Head_Neutral_Short_02_WM.wav",
       "Path": "SFX\\Robot_Vic_Sfx__Head_Neutral_Short_02_WM_18FE9C92.wem"
-     },
-     {
-      "Id": "291133127",
-      "Language": "SFX",
-      "ShortName": "En_Uk_Avs_System_Prompt_Error_Offline_Not_Connected_To_Service_Else.wav",
-      "Path": "SFX\\En_Uk_Avs_System_Prompt_Error_Offline_Not_Connected_To_Service_Else_18FE9C92.wem",
-      "PrefetchSize": "1864"
      },
      {
       "Id": "293006644",
@@ -15191,13 +14591,6 @@
       "ShortName": "Robot_Vic_Sfx__Scrn_Neutral_02_WM.wav",
       "Path": "SFX\\Robot_Vic_Sfx__Scrn_Neutral_02_WM_18FE9C92.wem",
       "PrefetchSize": "2764"
-     },
-     {
-      "Id": "321168154",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing_Touch.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing_Touch_18FE9C92.wem",
-      "PrefetchSize": "1864"
      },
      {
       "Id": "321233396",
@@ -15401,13 +14794,6 @@
       "PrefetchSize": "1864"
      },
      {
-      "Id": "354457250",
-      "Language": "SFX",
-      "ShortName": "En_Us_Avs_System_Prompt_Error_Cannot_Play_Song.wav",
-      "Path": "SFX\\En_Us_Avs_System_Prompt_Error_Cannot_Play_Song_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
       "Id": "355588167",
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Lift_Happy_Long_06_WM.wav",
@@ -15447,13 +14833,6 @@
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Emote_Greeting_Goodnight_Sleep_03_WM.wav",
       "Path": "SFX\\Robot_Vic_Sfx__Emote_Greeting_Goodnight_Sleep_03_WM_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "363871174",
-      "Language": "SFX",
-      "ShortName": "En_Au_Avs_System_Prompt_Error_Cannot_Play_Song.wav",
-      "Path": "SFX\\En_Au_Avs_System_Prompt_Error_Cannot_Play_Song_18FE9C92.wem",
       "PrefetchSize": "1864"
      },
      {
@@ -15572,13 +14951,6 @@
       "PrefetchSize": "2764"
      },
      {
-      "Id": "384248499",
-      "Language": "SFX",
-      "ShortName": "en_us_avs_system_prompt_error_offline_not_registered.wav",
-      "Path": "SFX\\en_us_avs_system_prompt_error_offline_not_registered_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
       "Id": "385451478",
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Lift_Curious_Short_09_WM.wav",
@@ -15660,13 +15032,6 @@
       "PrefetchSize": "1864"
      },
      {
-      "Id": "390975124",
-      "Language": "SFX",
-      "ShortName": "En_Au_Avs_System_Prompt_Error_Offline_Not_Connected_To_Internet.wav",
-      "Path": "SFX\\En_Au_Avs_System_Prompt_Error_Offline_Not_Connected_To_Internet_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
       "Id": "391546754",
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Head_Happy_Micro_07_WM.wav",
@@ -15691,13 +15056,6 @@
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Head_Neutral_Micro_04_WM.wav",
       "Path": "SFX\\Robot_Vic_Sfx__Head_Neutral_Micro_04_WM_18FE9C92.wem"
-     },
-     {
-      "Id": "397869776",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Disconnected.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Disconnected_18FE9C92.wem",
-      "PrefetchSize": "1864"
      },
      {
       "Id": "398897657",
@@ -16177,13 +15535,6 @@
       "PrefetchSize": "1864"
      },
      {
-      "Id": "462646033",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01_Short.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01_Short_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
       "Id": "463717889",
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Head_Frustrated_Short_09_WM.wav",
@@ -16268,13 +15619,6 @@
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Head_Neutral_Long_06_WM.wav",
       "Path": "SFX\\Robot_Vic_Sfx__Head_Neutral_Long_06_WM_18FE9C92.wem"
-     },
-     {
-      "Id": "471992505",
-      "Language": "SFX",
-      "ShortName": "En_Au_Avs_System_Prompt_Error_Offline_Not_Registered.wav",
-      "Path": "SFX\\En_Au_Avs_System_Prompt_Error_Offline_Not_Registered_18FE9C92.wem",
-      "PrefetchSize": "1864"
      },
      {
       "Id": "473161517",
@@ -16364,13 +15708,6 @@
       "PrefetchSize": "2764"
      },
      {
-      "Id": "484853542",
-      "Language": "SFX",
-      "ShortName": "En_Au_Avs_System_Prompt_Error_Offline_Lost_Connection.wav",
-      "Path": "SFX\\En_Au_Avs_System_Prompt_Error_Offline_Lost_Connection_39577E40.wem",
-      "PrefetchSize": "1864"
-     },
-     {
       "Id": "485036909",
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Power_On_Crooked_WM.wav",
@@ -16382,13 +15719,6 @@
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Emote_Curious_Long_02_WM.wav",
       "Path": "SFX\\Robot_Vic_Sfx__Emote_Curious_Long_02_WM_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "487935627",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Sfx__Timer_Set_WM.wav",
-      "Path": "SFX\\Robot_Vic_Sfx__Timer_Set_WM_75863587.wem",
       "PrefetchSize": "1864"
      },
      {
@@ -16622,13 +15952,6 @@
       "PrefetchSize": "1864"
      },
      {
-      "Id": "536768976",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound_Touch.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound_Touch_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
       "Id": "537088217",
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Head_Excited_Micro_06_WM.wav",
@@ -16728,13 +16051,6 @@
       "PrefetchSize": "1922"
      },
      {
-      "Id": "552855875",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_Utility_500ms_Blank.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_Utility_500ms_Blank_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
       "Id": "553343996",
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Head_Surprised_Micro_02_WM.wav",
@@ -16779,13 +16095,6 @@
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Lift_Sad_Micro_02_WM.wav",
       "Path": "SFX\\Robot_Vic_Sfx__Lift_Sad_Micro_02_WM_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "557810698",
-      "Language": "SFX",
-      "ShortName": "en_us_avs_system_prompt_error_offline_not_connected_to_internet.wav",
-      "Path": "SFX\\en_us_avs_system_prompt_error_offline_not_connected_to_internet_18FE9C92.wem",
       "PrefetchSize": "1864"
      },
      {
@@ -17497,13 +16806,6 @@
       "PrefetchSize": "1864"
      },
      {
-      "Id": "672491669",
-      "Language": "SFX",
-      "ShortName": "En_Uk_Avs_System_Prompt_Error_Offline_Not_Registered.wav",
-      "Path": "SFX\\En_Uk_Avs_System_Prompt_Error_Offline_Not_Registered_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
       "Id": "672523313",
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Holiday_Lights_Build_WM.wav",
@@ -17622,13 +16924,6 @@
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Head_Curious_Micro_08_WM.wav",
       "Path": "SFX\\Robot_Vic_Sfx__Head_Curious_Micro_08_WM_11DFCDB4.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "693349085",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound_18FE9C92.wem",
       "PrefetchSize": "1864"
      },
      {
@@ -18022,13 +17317,6 @@
       "Path": "SFX\\Robot_Vic_Sfx__Head_Sad_Long_07_WM_18FE9C92.wem"
      },
      {
-      "Id": "771240503",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Connected.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Connected_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
       "Id": "771839792",
       "Language": "SFX",
       "ShortName": "Vic_Robot_Sfx_Lift_High_Petting_Level_02_02_48k_WM.wav",
@@ -18157,13 +17445,6 @@
       "Path": "SFX\\Robot_Vic_Sfx__Head_Angry_Micro_05_WM_C75709FA.wem"
      },
      {
-      "Id": "798725762",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
       "Id": "800964721",
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Lift_Curious_Micro_10_WM.wav",
@@ -18195,13 +17476,6 @@
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Head_Neutral_Micro_08_WM.wav",
       "Path": "SFX\\Robot_Vic_Sfx__Head_Neutral_Micro_08_WM_ADF2E49F.wem"
-     },
-     {
-      "Id": "804950849",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01_18FE9C92.wem",
-      "PrefetchSize": "1864"
      },
      {
       "Id": "805423319",
@@ -18266,13 +17540,6 @@
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Emote_Weather_Windy_WM.wav",
       "Path": "SFX\\Robot_Vic_Sfx__Emote_Weather_Windy_WM_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "815558874",
-      "Language": "SFX",
-      "ShortName": "En_Uk_Avs_System_Prompt_Error_Offline_Not_Connected_To_Internet.wav",
-      "Path": "SFX\\En_Uk_Avs_System_Prompt_Error_Offline_Not_Connected_To_Internet_18FE9C92.wem",
       "PrefetchSize": "1864"
      },
      {
@@ -18642,13 +17909,6 @@
       "PrefetchSize": "1864"
      },
      {
-      "Id": "885518248",
-      "Language": "SFX",
-      "ShortName": "En_Au_Avs_System_Prompt_Error_Offline_Not_Connected_To_Service_Else.wav",
-      "Path": "SFX\\En_Au_Avs_System_Prompt_Error_Offline_Not_Connected_To_Service_Else_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
       "Id": "886620625",
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Head_Curious_Long_10_WM.wav",
@@ -18842,13 +18102,6 @@
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Head_Angry_Long_09_WM.wav",
       "Path": "SFX\\Robot_Vic_Sfx__Head_Angry_Long_09_WM_18FE9C92.wem"
-     },
-     {
-      "Id": "921668592",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_01.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_01_18FE9C92.wem",
-      "PrefetchSize": "1864"
      },
      {
       "Id": "921863983",
@@ -19173,13 +18426,6 @@
       "PrefetchSize": "1864"
      },
      {
-      "Id": "967572836",
-      "Language": "SFX",
-      "ShortName": "En_Uk_Avs_System_Prompt_Error_Offline_Lost_Connection.wav",
-      "Path": "SFX\\En_Uk_Avs_System_Prompt_Error_Offline_Lost_Connection_7ACD883A.wem",
-      "PrefetchSize": "1864"
-     },
-     {
       "Id": "967700349",
       "Language": "English(US)",
       "ShortName": "Robot_Vo__Shared_Angry_Muttering_19_WM.wav",
@@ -19232,13 +18478,6 @@
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Head_Happy_Micro_01_WM.wav",
       "Path": "SFX\\Robot_Vic_Sfx__Head_Happy_Micro_01_WM_0F66D131.wem"
-     },
-     {
-      "Id": "973934898",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02_18FE9C92.wem",
-      "PrefetchSize": "1864"
      },
      {
       "Id": "975812487",
@@ -19807,13 +19046,6 @@
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__No_Wifi_Icon_WM.wav",
       "Path": "SFX\\Robot_Vic_Sfx__No_Wifi_Icon_WM_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "1067902202",
-      "Language": "SFX",
-      "ShortName": "en_us_avs_system_prompt_error_offline_not_connected_to_service_else.wav",
-      "Path": "SFX\\en_us_avs_system_prompt_error_offline_not_connected_to_service_else_18FE9C92.wem",
       "PrefetchSize": "1864"
      },
      {
@@ -20806,608 +20038,6 @@
     ]
    },
    {
-    "Id": "2239866820",
-    "GUID": "{0B03C98A-0F1B-4C24-ABFE-94C5E37A4206}",
-    "Language": "SFX",
-    "ObjectPath": "\\SoundBanks\\Default Work Unit\\Victor_Banks\\Victor_Alexa",
-    "ShortName": "Victor_Alexa",
-    "Path": "Victor_Alexa.bnk",
-    "IncludedEvents": [
-     {
-      "Id": "1721825381",
-      "Name": "Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Cannot_Play_Song",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Standard\\Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Cannot_Play_Song",
-      "GUID": "{A842FEE1-058E-4286-9107-771271BE39D8}",
-      "DurationType": "OneShot",
-      "DurationMin": "1.821500",
-      "DurationMax": "1.896145"
-     },
-     {
-      "Id": "2347545436",
-      "Name": "Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Offline_Lost_Connection",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Standard\\Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Offline_Lost_Connection",
-      "GUID": "{F03AA331-31CA-43FB-BB95-7B6C9BAB48E5}",
-      "DurationType": "OneShot",
-      "DurationMin": "2.473958",
-      "DurationMax": "2.583750"
-     },
-     {
-      "Id": "2960318302",
-      "Name": "Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Offline_Not_Connected_To_Internet",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Standard\\Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Offline_Not_Connected_To_Internet",
-      "GUID": "{E9AEE511-ACC7-4EB8-A78C-038CEC0B743D}",
-      "DurationType": "OneShot",
-      "DurationMin": "5.377958",
-      "DurationMax": "5.520000"
-     },
-     {
-      "Id": "1248646962",
-      "Name": "Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Offline_Not_Connected_To_Service_Else",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Standard\\Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Offline_Not_Connected_To_Service_Else",
-      "GUID": "{EC7F2D59-6CBE-41E9-B32C-415B0331AD7F}",
-      "DurationType": "OneShot",
-      "DurationMin": "4.417958",
-      "DurationMax": "5.112000"
-     },
-     {
-      "Id": "2172739081",
-      "Name": "Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Offline_Not_Registered",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Standard\\Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Offline_Not_Registered",
-      "GUID": "{9A967C32-E46D-465B-B90F-40FE2217FD55}",
-      "DurationType": "OneShot",
-      "DurationMin": "4.225958",
-      "DurationMax": "4.392000"
-     },
-     {
-      "Id": "2688639192",
-      "Name": "Play__Robot_Vic_Alexa__External_Alerts_Pause",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Plugin_Pause_Unpause\\Play__Robot_Vic_Alexa__External_Alerts_Pause",
-      "GUID": "{F0BE141B-670B-4365-BB52-3D6415F3D7FD}",
-      "MaxAttenuation": "0.000000",
-      "DurationType": "OneShot",
-      "DurationMin": "0.000000",
-      "DurationMax": "0.000000"
-     },
-     {
-      "Id": "1768349824",
-      "Name": "Play__Robot_Vic_Alexa__External_Alerts_Play",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Play__Robot_Vic_Alexa__External_Alerts_Play",
-      "GUID": "{0A92A260-07CB-43A3-9076-6D8EEFBD3DA6}",
-      "DurationType": "Unknown"
-     },
-     {
-      "Id": "2869910227",
-      "Name": "Play__Robot_Vic_Alexa__External_Alerts_Resume",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Plugin_Pause_Unpause\\Play__Robot_Vic_Alexa__External_Alerts_Resume",
-      "GUID": "{F246B01B-6A31-4BB1-A40F-D2424CA3383F}",
-      "MaxAttenuation": "0.000000",
-      "DurationType": "OneShot",
-      "DurationMin": "0.000000",
-      "DurationMax": "0.000000"
-     },
-     {
-      "Id": "3478768817",
-      "Name": "Play__Robot_Vic_Alexa__External_Media_Pause",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Plugin_Pause_Unpause\\Play__Robot_Vic_Alexa__External_Media_Pause",
-      "GUID": "{24C69C2C-AE83-4004-9156-4F7300FD8393}",
-      "MaxAttenuation": "0.000000",
-      "DurationType": "OneShot",
-      "DurationMin": "0.000000",
-      "DurationMax": "0.000000"
-     },
-     {
-      "Id": "857094875",
-      "Name": "Play__Robot_Vic_Alexa__External_Media_Play",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Play__Robot_Vic_Alexa__External_Media_Play",
-      "GUID": "{B905CB18-26DA-4804-943A-BDF4F2C6465C}",
-      "DurationType": "Unknown"
-     },
-     {
-      "Id": "94934096",
-      "Name": "Play__Robot_Vic_Alexa__External_Media_Resume",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Plugin_Pause_Unpause\\Play__Robot_Vic_Alexa__External_Media_Resume",
-      "GUID": "{E2B6D56B-4579-4CB2-93A7-BA00717E0A27}",
-      "MaxAttenuation": "0.000000",
-      "DurationType": "OneShot",
-      "DurationMin": "0.000000",
-      "DurationMax": "0.000000"
-     },
-     {
-      "Id": "2821049893",
-      "Name": "Play__Robot_Vic_Alexa__External_Notifications_Pause",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Plugin_Pause_Unpause\\Play__Robot_Vic_Alexa__External_Notifications_Pause",
-      "GUID": "{6B24D351-DEE5-4294-943A-29E25DB820B3}",
-      "MaxAttenuation": "0.000000",
-      "DurationType": "OneShot",
-      "DurationMin": "0.000000",
-      "DurationMax": "0.000000"
-     },
-     {
-      "Id": "3096506751",
-      "Name": "Play__Robot_Vic_Alexa__External_Notifications_Play",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Play__Robot_Vic_Alexa__External_Notifications_Play",
-      "GUID": "{4402CDF5-B97F-41CB-9F9C-39B530974019}",
-      "DurationType": "Unknown"
-     },
-     {
-      "Id": "4266515628",
-      "Name": "Play__Robot_Vic_Alexa__External_Notifications_Resume",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Plugin_Pause_Unpause\\Play__Robot_Vic_Alexa__External_Notifications_Resume",
-      "GUID": "{DABC3257-854D-41F0-A00A-F26C668FD080}",
-      "MaxAttenuation": "0.000000",
-      "DurationType": "OneShot",
-      "DurationMin": "0.000000",
-      "DurationMax": "0.000000"
-     },
-     {
-      "Id": "1040115983",
-      "Name": "Play__Robot_Vic_Alexa__External_Voice_Pause",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Plugin_Pause_Unpause\\Play__Robot_Vic_Alexa__External_Voice_Pause",
-      "GUID": "{F3DE9B49-BC68-45E5-9735-0A3E085E77D2}",
-      "MaxAttenuation": "0.000000",
-      "DurationType": "OneShot",
-      "DurationMin": "0.000000",
-      "DurationMax": "0.000000"
-     },
-     {
-      "Id": "1439924065",
-      "Name": "Play__Robot_Vic_Alexa__External_Voice_Play",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Play__Robot_Vic_Alexa__External_Voice_Play",
-      "GUID": "{863704C5-191C-4555-858C-0A3EE4266CC9}",
-      "DurationType": "Unknown"
-     },
-     {
-      "Id": "3149295678",
-      "Name": "Play__Robot_Vic_Alexa__External_Voice_Resume",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Plugin_Pause_Unpause\\Play__Robot_Vic_Alexa__External_Voice_Resume",
-      "GUID": "{2A63F4CE-0BEE-4AE7-B865-E25F76445B49}",
-      "MaxAttenuation": "0.000000",
-      "DurationType": "OneShot",
-      "DurationMin": "0.000000",
-      "DurationMax": "0.000000"
-     },
-     {
-      "Id": "1345769624",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_01",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_01",
-      "GUID": "{58D51F80-5D0C-4554-A209-EA27085CEE7D}",
-      "DurationType": "OneShot",
-      "DurationMin": "1.428980",
-      "DurationMax": "1.428980"
-     },
-     {
-      "Id": "1345769626",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_03",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_03",
-      "GUID": "{720A7328-4B62-487E-960A-1525708F53E4}",
-      "DurationType": "OneShot",
-      "DurationMin": "1.764989",
-      "DurationMax": "1.764989"
-     },
-     {
-      "Id": "1824844463",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Connected",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Connected",
-      "GUID": "{A707744B-0C6C-4829-B040-B7427BCF5653}",
-      "DurationType": "OneShot",
-      "DurationMin": "1.356984",
-      "DurationMax": "1.356984"
-     },
-     {
-      "Id": "815245339",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Disconnected",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Disconnected",
-      "GUID": "{32D0E874-7F85-48A5-A7B9-DD006E4E6D93}",
-      "DurationType": "OneShot",
-      "DurationMin": "1.260998",
-      "DurationMax": "1.260998"
-     },
-     {
-      "Id": "1150286419",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_State_Privacy_Mode_Off",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_State_Privacy_Mode_Off",
-      "GUID": "{B74D719A-C7D4-47F6-8847-9F07D45E726C}",
-      "DurationType": "OneShot",
-      "DurationMin": "0.450023",
-      "DurationMax": "0.450023"
-     },
-     {
-      "Id": "854495775",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_State_Privacy_Mode_On",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_State_Privacy_Mode_On",
-      "GUID": "{6452D28C-BDF4-4EB0-8B0C-A41DFE73D855}",
-      "DurationType": "OneShot",
-      "DurationMin": "0.350000",
-      "DurationMax": "0.350000"
-     },
-     {
-      "Id": "219117156",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01",
-      "GUID": "{299D981C-80A0-4C7C-9FCD-B8F7E0774565}",
-      "DurationType": "OneShot",
-      "DurationMin": "6.060998",
-      "DurationMax": "6.060998"
-     },
-     {
-      "Id": "1818400219",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01_Short",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01_Short",
-      "GUID": "{11F1F427-0E27-41E7-BD99-D2339E11E6D1}",
-      "DurationType": "OneShot",
-      "DurationMin": "2.000476",
-      "DurationMax": "2.000476"
-     },
-     {
-      "Id": "219117159",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02",
-      "GUID": "{2AF616D1-FCFB-4D8E-B4DC-27ED347FC37F}",
-      "DurationType": "OneShot",
-      "DurationMin": "6.060998",
-      "DurationMax": "6.060998"
-     },
-     {
-      "Id": "2441768920",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02_Short",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02_Short",
-      "GUID": "{DB3FFC97-9036-4210-A794-5CA29D0BF414}",
-      "DurationType": "OneShot",
-      "DurationMin": "2.000000",
-      "DurationMax": "2.000000"
-     },
-     {
-      "Id": "307430215",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing",
-      "GUID": "{1E23D501-16E7-4BCF-9F0F-EE2E0F7145A8}",
-      "DurationType": "OneShot",
-      "DurationMin": "0.700000",
-      "DurationMax": "0.700000"
-     },
-     {
-      "Id": "2725306379",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing_Touch",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing_Touch",
-      "GUID": "{7817BDE5-E278-4B88-A5E1-1E4725AC73C8}",
-      "DurationType": "OneShot",
-      "DurationMin": "0.700000",
-      "DurationMax": "0.700000"
-     },
-     {
-      "Id": "1370162399",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound",
-      "GUID": "{0EA377D0-A0E5-425A-8397-4D7427B2C663}",
-      "DurationType": "OneShot",
-      "DurationMin": "0.471950",
-      "DurationMax": "0.471950"
-     },
-     {
-      "Id": "1028223059",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound_Touch",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound_Touch",
-      "GUID": "{9DA23A0C-646C-4778-A565-99ACF4B0FC4F}",
-      "DurationType": "OneShot",
-      "DurationMin": "0.471950",
-      "DurationMax": "0.471950"
-     },
-     {
-      "Id": "4035154116",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_Utility_500ms_Blank",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_Utility_500ms_Blank",
-      "GUID": "{F8EBB6AC-64AB-4A4E-A771-A3C32D3ED38E}",
-      "DurationType": "OneShot",
-      "DurationMin": "0.500000",
-      "DurationMax": "0.500000"
-     }
-    ],
-    "ReferencedStreamedFiles": [
-     {
-      "Id": "40446947"
-     },
-     {
-      "Id": "191172541"
-     },
-     {
-      "Id": "237790303"
-     },
-     {
-      "Id": "247820993"
-     },
-     {
-      "Id": "268033897"
-     },
-     {
-      "Id": "291133127"
-     },
-     {
-      "Id": "321168154"
-     },
-     {
-      "Id": "354457250"
-     },
-     {
-      "Id": "363871174"
-     },
-     {
-      "Id": "384248499"
-     },
-     {
-      "Id": "390975124"
-     },
-     {
-      "Id": "397869776"
-     },
-     {
-      "Id": "462646033"
-     },
-     {
-      "Id": "471992505"
-     },
-     {
-      "Id": "484853542"
-     },
-     {
-      "Id": "536768976"
-     },
-     {
-      "Id": "552855875"
-     },
-     {
-      "Id": "557810698"
-     },
-     {
-      "Id": "672491669"
-     },
-     {
-      "Id": "693349085"
-     },
-     {
-      "Id": "771240503"
-     },
-     {
-      "Id": "798725762"
-     },
-     {
-      "Id": "804950849"
-     },
-     {
-      "Id": "815558874"
-     },
-     {
-      "Id": "885518248"
-     },
-     {
-      "Id": "921668592"
-     },
-     {
-      "Id": "967572836"
-     },
-     {
-      "Id": "973934898"
-     },
-     {
-      "Id": "1049288816"
-     },
-     {
-      "Id": "1067902202"
-     }
-    ],
-    "IncludedMemoryFiles": [
-     {
-      "Id": "40446947",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_03.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_03_45A4862A.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "191172541",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02_Short.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02_Short_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "237790303",
-      "Language": "SFX",
-      "ShortName": "en_us_avs_system_prompt_error_offline_lost_connection.wav",
-      "Path": "SFX\\en_us_avs_system_prompt_error_offline_lost_connection_E107B17A.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "247820993",
-      "Language": "SFX",
-      "ShortName": "En_Uk_Avs_System_Prompt_Error_Cannot_Play_Song.wav",
-      "Path": "SFX\\En_Uk_Avs_System_Prompt_Error_Cannot_Play_Song_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "268033897",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_State_Privacy_Mode_On.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_State_Privacy_Mode_On_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "291133127",
-      "Language": "SFX",
-      "ShortName": "En_Uk_Avs_System_Prompt_Error_Offline_Not_Connected_To_Service_Else.wav",
-      "Path": "SFX\\En_Uk_Avs_System_Prompt_Error_Offline_Not_Connected_To_Service_Else_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "321168154",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing_Touch.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing_Touch_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "354457250",
-      "Language": "SFX",
-      "ShortName": "En_Us_Avs_System_Prompt_Error_Cannot_Play_Song.wav",
-      "Path": "SFX\\En_Us_Avs_System_Prompt_Error_Cannot_Play_Song_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "363871174",
-      "Language": "SFX",
-      "ShortName": "En_Au_Avs_System_Prompt_Error_Cannot_Play_Song.wav",
-      "Path": "SFX\\En_Au_Avs_System_Prompt_Error_Cannot_Play_Song_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "384248499",
-      "Language": "SFX",
-      "ShortName": "en_us_avs_system_prompt_error_offline_not_registered.wav",
-      "Path": "SFX\\en_us_avs_system_prompt_error_offline_not_registered_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "390975124",
-      "Language": "SFX",
-      "ShortName": "En_Au_Avs_System_Prompt_Error_Offline_Not_Connected_To_Internet.wav",
-      "Path": "SFX\\En_Au_Avs_System_Prompt_Error_Offline_Not_Connected_To_Internet_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "397869776",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Disconnected.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Disconnected_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "462646033",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01_Short.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01_Short_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "471992505",
-      "Language": "SFX",
-      "ShortName": "En_Au_Avs_System_Prompt_Error_Offline_Not_Registered.wav",
-      "Path": "SFX\\En_Au_Avs_System_Prompt_Error_Offline_Not_Registered_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "484853542",
-      "Language": "SFX",
-      "ShortName": "En_Au_Avs_System_Prompt_Error_Offline_Lost_Connection.wav",
-      "Path": "SFX\\En_Au_Avs_System_Prompt_Error_Offline_Lost_Connection_39577E40.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "536768976",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound_Touch.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound_Touch_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "552855875",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_Utility_500ms_Blank.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_Utility_500ms_Blank_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "557810698",
-      "Language": "SFX",
-      "ShortName": "en_us_avs_system_prompt_error_offline_not_connected_to_internet.wav",
-      "Path": "SFX\\en_us_avs_system_prompt_error_offline_not_connected_to_internet_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "672491669",
-      "Language": "SFX",
-      "ShortName": "En_Uk_Avs_System_Prompt_Error_Offline_Not_Registered.wav",
-      "Path": "SFX\\En_Uk_Avs_System_Prompt_Error_Offline_Not_Registered_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "693349085",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "771240503",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Connected.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Connected_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "798725762",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "804950849",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "815558874",
-      "Language": "SFX",
-      "ShortName": "En_Uk_Avs_System_Prompt_Error_Offline_Not_Connected_To_Internet.wav",
-      "Path": "SFX\\En_Uk_Avs_System_Prompt_Error_Offline_Not_Connected_To_Internet_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "885518248",
-      "Language": "SFX",
-      "ShortName": "En_Au_Avs_System_Prompt_Error_Offline_Not_Connected_To_Service_Else.wav",
-      "Path": "SFX\\En_Au_Avs_System_Prompt_Error_Offline_Not_Connected_To_Service_Else_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "921668592",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_01.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_01_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "967572836",
-      "Language": "SFX",
-      "ShortName": "En_Uk_Avs_System_Prompt_Error_Offline_Lost_Connection.wav",
-      "Path": "SFX\\En_Uk_Avs_System_Prompt_Error_Offline_Lost_Connection_7ACD883A.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "973934898",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "1049288816",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_State_Privacy_Mode_Off.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_State_Privacy_Mode_Off_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "1067902202",
-      "Language": "SFX",
-      "ShortName": "en_us_avs_system_prompt_error_offline_not_connected_to_service_else.wav",
-      "Path": "SFX\\en_us_avs_system_prompt_error_offline_not_connected_to_service_else_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     }
-    ]
-   },
-   {
     "Id": "2740517684",
     "GUID": "{E18FDC95-59C7-4D57-B253-5A99C882CF53}",
     "Language": "SFX",
@@ -21524,24 +20154,6 @@
       "DurationType": "OneShot",
       "DurationMin": "0.000000",
       "DurationMax": "0.000000"
-     },
-     {
-      "Id": "652872314",
-      "Name": "Play__Robot_Vic_Sfx__Alexa_Display_Off",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Sfx\\Robot_Vic_Sfx__Misc\\Robot_Vic_Sfx_Alexa_Misc\\Play__Robot_Vic_Sfx__Alexa_Display_Off",
-      "GUID": "{E970F1EC-FB44-4CCF-9C75-0E273E4BBAC7}",
-      "DurationType": "OneShot",
-      "DurationMin": "0.692286",
-      "DurationMax": "0.692286"
-     },
-     {
-      "Id": "2943586044",
-      "Name": "Play__Robot_Vic_Sfx__Alexa_Display_On",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Sfx\\Robot_Vic_Sfx__Misc\\Robot_Vic_Sfx_Alexa_Misc\\Play__Robot_Vic_Sfx__Alexa_Display_On",
-      "GUID": "{5F7B0A1C-3432-4D02-9EB6-4FBEC46B7913}",
-      "DurationType": "OneShot",
-      "DurationMin": "0.644542",
-      "DurationMax": "0.644542"
      },
      {
       "Id": "1135332675",
@@ -26002,9 +24614,6 @@
       "Id": "289708520"
      },
      {
-      "Id": "290050951"
-     },
-     {
       "Id": "293006644"
      },
      {
@@ -26471,9 +25080,6 @@
      },
      {
       "Id": "486951064"
-     },
-     {
-      "Id": "487935627"
      },
      {
       "Id": "488485103"
@@ -30246,13 +28852,6 @@
       "Path": "SFX\\Robot_Vic_Sfx__Lift_End_Click_03_WM_18FE9C92.wem"
      },
      {
-      "Id": "290050951",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Sfx__Dsp_Loop_Off_WM.wav",
-      "Path": "SFX\\Robot_Vic_Sfx__Dsp_Loop_Off_WM_727FBCB9.wem",
-      "PrefetchSize": "2764"
-     },
-     {
       "Id": "290299520",
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Head_Neutral_Short_02_WM.wav",
@@ -31667,13 +30266,6 @@
       "ShortName": "Robot_Vic_Sfx__Scrn_Angry_03_WM.wav",
       "Path": "SFX\\Robot_Vic_Sfx__Scrn_Angry_03_WM_BC92AD9E.wem",
       "PrefetchSize": "2702"
-     },
-     {
-      "Id": "487935627",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Sfx__Timer_Set_WM.wav",
-      "Path": "SFX\\Robot_Vic_Sfx__Timer_Set_WM_75863587.wem",
-      "PrefetchSize": "1864"
      },
      {
       "Id": "488485103",
@@ -36406,195 +34998,6 @@
       "DurationType": "Unknown"
      },
      {
-      "Id": "1721825381",
-      "Name": "Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Cannot_Play_Song",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Standard\\Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Cannot_Play_Song",
-      "GUID": "{A842FEE1-058E-4286-9107-771271BE39D8}",
-      "DurationType": "OneShot",
-      "DurationMin": "1.821500",
-      "DurationMax": "1.896145"
-     },
-     {
-      "Id": "2347545436",
-      "Name": "Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Offline_Lost_Connection",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Standard\\Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Offline_Lost_Connection",
-      "GUID": "{F03AA331-31CA-43FB-BB95-7B6C9BAB48E5}",
-      "DurationType": "OneShot",
-      "DurationMin": "2.473958",
-      "DurationMax": "2.583750"
-     },
-     {
-      "Id": "2960318302",
-      "Name": "Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Offline_Not_Connected_To_Internet",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Standard\\Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Offline_Not_Connected_To_Internet",
-      "GUID": "{E9AEE511-ACC7-4EB8-A78C-038CEC0B743D}",
-      "DurationType": "OneShot",
-      "DurationMin": "5.377958",
-      "DurationMax": "5.520000"
-     },
-     {
-      "Id": "1248646962",
-      "Name": "Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Offline_Not_Connected_To_Service_Else",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Standard\\Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Offline_Not_Connected_To_Service_Else",
-      "GUID": "{EC7F2D59-6CBE-41E9-B32C-415B0331AD7F}",
-      "DurationType": "OneShot",
-      "DurationMin": "4.417958",
-      "DurationMax": "5.112000"
-     },
-     {
-      "Id": "2172739081",
-      "Name": "Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Offline_Not_Registered",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Standard\\Play__Robot_Vic_Alexa__Avs_System_Prompt_Error_Offline_Not_Registered",
-      "GUID": "{9A967C32-E46D-465B-B90F-40FE2217FD55}",
-      "DurationType": "OneShot",
-      "DurationMin": "4.225958",
-      "DurationMax": "4.392000"
-     },
-     {
-      "Id": "2688639192",
-      "Name": "Play__Robot_Vic_Alexa__External_Alerts_Pause",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Plugin_Pause_Unpause\\Play__Robot_Vic_Alexa__External_Alerts_Pause",
-      "GUID": "{F0BE141B-670B-4365-BB52-3D6415F3D7FD}",
-      "MaxAttenuation": "0.000000",
-      "DurationType": "OneShot",
-      "DurationMin": "0.000000",
-      "DurationMax": "0.000000"
-     },
-     {
-      "Id": "1768349824",
-      "Name": "Play__Robot_Vic_Alexa__External_Alerts_Play",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Play__Robot_Vic_Alexa__External_Alerts_Play",
-      "GUID": "{0A92A260-07CB-43A3-9076-6D8EEFBD3DA6}",
-      "DurationType": "Unknown"
-     },
-     {
-      "Id": "2869910227",
-      "Name": "Play__Robot_Vic_Alexa__External_Alerts_Resume",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Plugin_Pause_Unpause\\Play__Robot_Vic_Alexa__External_Alerts_Resume",
-      "GUID": "{F246B01B-6A31-4BB1-A40F-D2424CA3383F}",
-      "MaxAttenuation": "0.000000",
-      "DurationType": "OneShot",
-      "DurationMin": "0.000000",
-      "DurationMax": "0.000000"
-     },
-     {
-      "Id": "3478768817",
-      "Name": "Play__Robot_Vic_Alexa__External_Media_Pause",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Plugin_Pause_Unpause\\Play__Robot_Vic_Alexa__External_Media_Pause",
-      "GUID": "{24C69C2C-AE83-4004-9156-4F7300FD8393}",
-      "MaxAttenuation": "0.000000",
-      "DurationType": "OneShot",
-      "DurationMin": "0.000000",
-      "DurationMax": "0.000000"
-     },
-     {
-      "Id": "857094875",
-      "Name": "Play__Robot_Vic_Alexa__External_Media_Play",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Play__Robot_Vic_Alexa__External_Media_Play",
-      "GUID": "{B905CB18-26DA-4804-943A-BDF4F2C6465C}",
-      "DurationType": "Unknown"
-     },
-     {
-      "Id": "94934096",
-      "Name": "Play__Robot_Vic_Alexa__External_Media_Resume",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Plugin_Pause_Unpause\\Play__Robot_Vic_Alexa__External_Media_Resume",
-      "GUID": "{E2B6D56B-4579-4CB2-93A7-BA00717E0A27}",
-      "MaxAttenuation": "0.000000",
-      "DurationType": "OneShot",
-      "DurationMin": "0.000000",
-      "DurationMax": "0.000000"
-     },
-     {
-      "Id": "2821049893",
-      "Name": "Play__Robot_Vic_Alexa__External_Notifications_Pause",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Plugin_Pause_Unpause\\Play__Robot_Vic_Alexa__External_Notifications_Pause",
-      "GUID": "{6B24D351-DEE5-4294-943A-29E25DB820B3}",
-      "MaxAttenuation": "0.000000",
-      "DurationType": "OneShot",
-      "DurationMin": "0.000000",
-      "DurationMax": "0.000000"
-     },
-     {
-      "Id": "3096506751",
-      "Name": "Play__Robot_Vic_Alexa__External_Notifications_Play",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Play__Robot_Vic_Alexa__External_Notifications_Play",
-      "GUID": "{4402CDF5-B97F-41CB-9F9C-39B530974019}",
-      "DurationType": "Unknown"
-     },
-     {
-      "Id": "4266515628",
-      "Name": "Play__Robot_Vic_Alexa__External_Notifications_Resume",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Plugin_Pause_Unpause\\Play__Robot_Vic_Alexa__External_Notifications_Resume",
-      "GUID": "{DABC3257-854D-41F0-A00A-F26C668FD080}",
-      "MaxAttenuation": "0.000000",
-      "DurationType": "OneShot",
-      "DurationMin": "0.000000",
-      "DurationMax": "0.000000"
-     },
-     {
-      "Id": "1040115983",
-      "Name": "Play__Robot_Vic_Alexa__External_Voice_Pause",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Plugin_Pause_Unpause\\Play__Robot_Vic_Alexa__External_Voice_Pause",
-      "GUID": "{F3DE9B49-BC68-45E5-9735-0A3E085E77D2}",
-      "MaxAttenuation": "0.000000",
-      "DurationType": "OneShot",
-      "DurationMin": "0.000000",
-      "DurationMax": "0.000000"
-     },
-     {
-      "Id": "1439924065",
-      "Name": "Play__Robot_Vic_Alexa__External_Voice_Play",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Play__Robot_Vic_Alexa__External_Voice_Play",
-      "GUID": "{863704C5-191C-4555-858C-0A3EE4266CC9}",
-      "DurationType": "Unknown"
-     },
-     {
-      "Id": "3149295678",
-      "Name": "Play__Robot_Vic_Alexa__External_Voice_Resume",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Plugin_Pause_Unpause\\Play__Robot_Vic_Alexa__External_Voice_Resume",
-      "GUID": "{2A63F4CE-0BEE-4AE7-B865-E25F76445B49}",
-      "MaxAttenuation": "0.000000",
-      "DurationType": "OneShot",
-      "DurationMin": "0.000000",
-      "DurationMax": "0.000000"
-     },
-     {
-      "Id": "1345769624",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_01",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_01",
-      "GUID": "{58D51F80-5D0C-4554-A209-EA27085CEE7D}",
-      "DurationType": "OneShot",
-      "DurationMin": "1.428980",
-      "DurationMax": "1.428980"
-     },
-     {
-      "Id": "1345769626",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_03",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_03",
-      "GUID": "{720A7328-4B62-487E-960A-1525708F53E4}",
-      "DurationType": "OneShot",
-      "DurationMin": "1.764989",
-      "DurationMax": "1.764989"
-     },
-     {
-      "Id": "1824844463",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Connected",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Connected",
-      "GUID": "{A707744B-0C6C-4829-B040-B7427BCF5653}",
-      "DurationType": "OneShot",
-      "DurationMin": "1.356984",
-      "DurationMax": "1.356984"
-     },
-     {
-      "Id": "815245339",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Disconnected",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Disconnected",
-      "GUID": "{32D0E874-7F85-48A5-A7B9-DD006E4E6D93}",
-      "DurationType": "OneShot",
-      "DurationMin": "1.260998",
-      "DurationMax": "1.260998"
-     },
-     {
       "Id": "1150286419",
       "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_State_Privacy_Mode_Off",
       "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_State_Privacy_Mode_Off",
@@ -36611,87 +35014,6 @@
       "DurationType": "OneShot",
       "DurationMin": "0.350000",
       "DurationMax": "0.350000"
-     },
-     {
-      "Id": "219117156",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01",
-      "GUID": "{299D981C-80A0-4C7C-9FCD-B8F7E0774565}",
-      "DurationType": "OneShot",
-      "DurationMin": "6.060998",
-      "DurationMax": "6.060998"
-     },
-     {
-      "Id": "1818400219",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01_Short",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01_Short",
-      "GUID": "{11F1F427-0E27-41E7-BD99-D2339E11E6D1}",
-      "DurationType": "OneShot",
-      "DurationMin": "2.000476",
-      "DurationMax": "2.000476"
-     },
-     {
-      "Id": "219117159",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02",
-      "GUID": "{2AF616D1-FCFB-4D8E-B4DC-27ED347FC37F}",
-      "DurationType": "OneShot",
-      "DurationMin": "6.060998",
-      "DurationMax": "6.060998"
-     },
-     {
-      "Id": "2441768920",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02_Short",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02_Short",
-      "GUID": "{DB3FFC97-9036-4210-A794-5CA29D0BF414}",
-      "DurationType": "OneShot",
-      "DurationMin": "2.000000",
-      "DurationMax": "2.000000"
-     },
-     {
-      "Id": "307430215",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing",
-      "GUID": "{1E23D501-16E7-4BCF-9F0F-EE2E0F7145A8}",
-      "DurationType": "OneShot",
-      "DurationMin": "0.700000",
-      "DurationMax": "0.700000"
-     },
-     {
-      "Id": "2725306379",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing_Touch",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing_Touch",
-      "GUID": "{7817BDE5-E278-4B88-A5E1-1E4725AC73C8}",
-      "DurationType": "OneShot",
-      "DurationMin": "0.700000",
-      "DurationMax": "0.700000"
-     },
-     {
-      "Id": "1370162399",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound",
-      "GUID": "{0EA377D0-A0E5-425A-8397-4D7427B2C663}",
-      "DurationType": "OneShot",
-      "DurationMin": "0.471950",
-      "DurationMax": "0.471950"
-     },
-     {
-      "Id": "1028223059",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound_Touch",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound_Touch",
-      "GUID": "{9DA23A0C-646C-4778-A565-99ACF4B0FC4F}",
-      "DurationType": "OneShot",
-      "DurationMin": "0.471950",
-      "DurationMax": "0.471950"
-     },
-     {
-      "Id": "4035154116",
-      "Name": "Play__Robot_Vic_Alexa__Sfx_Sml_Utility_500ms_Blank",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Alexa\\Robot_Vic_Alexa__Sfx\\Robot_Vic_Alexa__Sfx_Sml\\Play__Robot_Vic_Alexa__Sfx_Sml_Utility_500ms_Blank",
-      "GUID": "{F8EBB6AC-64AB-4A4E-A771-A3C32D3ED38E}",
-      "DurationType": "OneShot",
-      "DurationMin": "0.500000",
-      "DurationMax": "0.500000"
      },
      {
       "Id": "3575715931",
@@ -36772,24 +35094,6 @@
       "DurationType": "OneShot",
       "DurationMin": "0.000000",
       "DurationMax": "0.000000"
-     },
-     {
-      "Id": "652872314",
-      "Name": "Play__Robot_Vic_Sfx__Alexa_Display_Off",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Sfx\\Robot_Vic_Sfx__Misc\\Robot_Vic_Sfx_Alexa_Misc\\Play__Robot_Vic_Sfx__Alexa_Display_Off",
-      "GUID": "{E970F1EC-FB44-4CCF-9C75-0E273E4BBAC7}",
-      "DurationType": "OneShot",
-      "DurationMin": "0.692286",
-      "DurationMax": "0.692286"
-     },
-     {
-      "Id": "2943586044",
-      "Name": "Play__Robot_Vic_Sfx__Alexa_Display_On",
-      "ObjectPath": "\\Events\\Victor\\Robot_Vic_Sfx\\Robot_Vic_Sfx__Misc\\Robot_Vic_Sfx_Alexa_Misc\\Play__Robot_Vic_Sfx__Alexa_Display_On",
-      "GUID": "{5F7B0A1C-3432-4D02-9EB6-4FBEC46B7913}",
-      "DurationType": "OneShot",
-      "DurationMin": "0.644542",
-      "DurationMax": "0.644542"
      },
      {
       "Id": "1135332675",
@@ -40660,9 +38964,6 @@
       "Id": "39491202"
      },
      {
-      "Id": "40446947"
-     },
-     {
       "Id": "41118270"
      },
      {
@@ -41095,9 +39396,6 @@
       "Id": "190575510"
      },
      {
-      "Id": "191172541"
-     },
-     {
       "Id": "192672482"
      },
      {
@@ -41236,9 +39534,6 @@
       "Id": "236539388"
      },
      {
-      "Id": "237790303"
-     },
-     {
       "Id": "239504915"
      },
      {
@@ -41252,9 +39547,6 @@
      },
      {
       "Id": "246669155"
-     },
-     {
-      "Id": "247820993"
      },
      {
       "Id": "247835548"
@@ -41395,12 +39687,6 @@
       "Id": "289708520"
      },
      {
-      "Id": "290050951"
-     },
-     {
-      "Id": "291133127"
-     },
-     {
       "Id": "293006644"
      },
      {
@@ -41456,9 +39742,6 @@
      },
      {
       "Id": "320748227"
-     },
-     {
-      "Id": "321168154"
      },
      {
       "Id": "321233396"
@@ -41527,9 +39810,6 @@
       "Id": "352943209"
      },
      {
-      "Id": "354457250"
-     },
-     {
       "Id": "355588167"
      },
      {
@@ -41549,9 +39829,6 @@
      },
      {
       "Id": "362362777"
-     },
-     {
-      "Id": "363871174"
      },
      {
       "Id": "369664963"
@@ -41599,9 +39876,6 @@
       "Id": "383623213"
      },
      {
-      "Id": "384248499"
-     },
-     {
       "Id": "385451478"
      },
      {
@@ -41629,16 +39903,10 @@
       "Id": "390571195"
      },
      {
-      "Id": "390975124"
-     },
-     {
       "Id": "392222669"
      },
      {
       "Id": "393881771"
-     },
-     {
-      "Id": "397869776"
      },
      {
       "Id": "398897657"
@@ -41803,9 +40071,6 @@
       "Id": "462482136"
      },
      {
-      "Id": "462646033"
-     },
-     {
       "Id": "463877779"
      },
      {
@@ -41828,9 +40093,6 @@
      },
      {
       "Id": "470869941"
-     },
-     {
-      "Id": "471992505"
      },
      {
       "Id": "473161517"
@@ -41860,16 +40122,10 @@
       "Id": "484291993"
      },
      {
-      "Id": "484853542"
-     },
-     {
       "Id": "485036909"
      },
      {
       "Id": "485395267"
-     },
-     {
-      "Id": "487935627"
      },
      {
       "Id": "488485103"
@@ -41935,9 +40191,6 @@
       "Id": "535381558"
      },
      {
-      "Id": "536768976"
-     },
-     {
       "Id": "537357337"
      },
      {
@@ -41971,9 +40224,6 @@
       "Id": "552072377"
      },
      {
-      "Id": "552855875"
-     },
-     {
       "Id": "554114233"
      },
      {
@@ -41987,9 +40237,6 @@
      },
      {
       "Id": "556614505"
-     },
-     {
-      "Id": "557810698"
      },
      {
       "Id": "557883551"
@@ -42235,9 +40482,6 @@
       "Id": "671442025"
      },
      {
-      "Id": "672491669"
-     },
-     {
       "Id": "672523313"
      },
      {
@@ -42278,9 +40522,6 @@
      },
      {
       "Id": "692693565"
-     },
-     {
-      "Id": "693349085"
      },
      {
       "Id": "694133480"
@@ -42412,9 +40653,6 @@
       "Id": "769117544"
      },
      {
-      "Id": "771240503"
-     },
-     {
       "Id": "771839792"
      },
      {
@@ -42460,9 +40698,6 @@
       "Id": "797069195"
      },
      {
-      "Id": "798725762"
-     },
-     {
       "Id": "798994491"
      },
      {
@@ -42473,9 +40708,6 @@
      },
      {
       "Id": "801498834"
-     },
-     {
-      "Id": "804950849"
      },
      {
       "Id": "805423319"
@@ -42491,9 +40723,6 @@
      },
      {
       "Id": "814123033"
-     },
-     {
-      "Id": "815558874"
      },
      {
       "Id": "820832547"
@@ -42589,9 +40818,6 @@
       "Id": "885348858"
      },
      {
-      "Id": "885518248"
-     },
-     {
       "Id": "886620625"
      },
      {
@@ -42665,9 +40891,6 @@
      },
      {
       "Id": "920315529"
-     },
-     {
-      "Id": "921668592"
      },
      {
       "Id": "921863983"
@@ -42772,9 +40995,6 @@
       "Id": "967408489"
      },
      {
-      "Id": "967572836"
-     },
-     {
       "Id": "967700349"
      },
      {
@@ -42791,9 +41011,6 @@
      },
      {
       "Id": "972160913"
-     },
-     {
-      "Id": "973934898"
      },
      {
       "Id": "974718992"
@@ -42980,9 +41197,6 @@
      },
      {
       "Id": "1067599833"
-     },
-     {
-      "Id": "1067902202"
      },
      {
       "Id": "1068878282"
@@ -43389,13 +41603,6 @@
       "ShortName": "Robot_Vic_Sfx__Tread_Surprised_Long_03_WM.wav",
       "Path": "SFX\\Robot_Vic_Sfx__Tread_Surprised_Long_03_WM_18FE9C92.wem",
       "PrefetchSize": "2764"
-     },
-     {
-      "Id": "40446947",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_03.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_03_45A4862A.wem",
-      "PrefetchSize": "1864"
      },
      {
       "Id": "41118270",
@@ -44657,13 +42864,6 @@
       "PrefetchSize": "1864"
      },
      {
-      "Id": "191172541",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02_Short.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02_Short_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
       "Id": "191356294",
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Head_Happy_Long_08_WM.wav",
@@ -45019,13 +43219,6 @@
       "PrefetchSize": "1864"
      },
      {
-      "Id": "237790303",
-      "Language": "SFX",
-      "ShortName": "en_us_avs_system_prompt_error_offline_lost_connection.wav",
-      "Path": "SFX\\en_us_avs_system_prompt_error_offline_lost_connection_E107B17A.wem",
-      "PrefetchSize": "1864"
-     },
-     {
       "Id": "239504915",
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Lift_Surprised_Short_06_WM.wav",
@@ -45064,13 +43257,6 @@
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Lift_Neutral_Short_04_WM.wav",
       "Path": "SFX\\Robot_Vic_Sfx__Lift_Neutral_Short_04_WM_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "247820993",
-      "Language": "SFX",
-      "ShortName": "En_Uk_Avs_System_Prompt_Error_Cannot_Play_Song.wav",
-      "Path": "SFX\\En_Uk_Avs_System_Prompt_Error_Cannot_Play_Song_18FE9C92.wem",
       "PrefetchSize": "1864"
      },
      {
@@ -45478,24 +43664,10 @@
       "Path": "SFX\\Robot_Vic_Sfx__Lift_End_Click_03_WM_18FE9C92.wem"
      },
      {
-      "Id": "290050951",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Sfx__Dsp_Loop_Off_WM.wav",
-      "Path": "SFX\\Robot_Vic_Sfx__Dsp_Loop_Off_WM_727FBCB9.wem",
-      "PrefetchSize": "2764"
-     },
-     {
       "Id": "290299520",
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Head_Neutral_Short_02_WM.wav",
       "Path": "SFX\\Robot_Vic_Sfx__Head_Neutral_Short_02_WM_18FE9C92.wem"
-     },
-     {
-      "Id": "291133127",
-      "Language": "SFX",
-      "ShortName": "En_Uk_Avs_System_Prompt_Error_Offline_Not_Connected_To_Service_Else.wav",
-      "Path": "SFX\\En_Uk_Avs_System_Prompt_Error_Offline_Not_Connected_To_Service_Else_18FE9C92.wem",
-      "PrefetchSize": "1864"
      },
      {
       "Id": "293006644",
@@ -45689,13 +43861,6 @@
       "ShortName": "Robot_Vic_Sfx__Scrn_Neutral_02_WM.wav",
       "Path": "SFX\\Robot_Vic_Sfx__Scrn_Neutral_02_WM_18FE9C92.wem",
       "PrefetchSize": "2764"
-     },
-     {
-      "Id": "321168154",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing_Touch.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing_Touch_18FE9C92.wem",
-      "PrefetchSize": "1864"
      },
      {
       "Id": "321233396",
@@ -45899,13 +44064,6 @@
       "PrefetchSize": "1864"
      },
      {
-      "Id": "354457250",
-      "Language": "SFX",
-      "ShortName": "En_Us_Avs_System_Prompt_Error_Cannot_Play_Song.wav",
-      "Path": "SFX\\En_Us_Avs_System_Prompt_Error_Cannot_Play_Song_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
       "Id": "355588167",
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Lift_Happy_Long_06_WM.wav",
@@ -45945,13 +44103,6 @@
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Emote_Greeting_Goodnight_Sleep_03_WM.wav",
       "Path": "SFX\\Robot_Vic_Sfx__Emote_Greeting_Goodnight_Sleep_03_WM_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "363871174",
-      "Language": "SFX",
-      "ShortName": "En_Au_Avs_System_Prompt_Error_Cannot_Play_Song.wav",
-      "Path": "SFX\\En_Au_Avs_System_Prompt_Error_Cannot_Play_Song_18FE9C92.wem",
       "PrefetchSize": "1864"
      },
      {
@@ -46070,13 +44221,6 @@
       "PrefetchSize": "2764"
      },
      {
-      "Id": "384248499",
-      "Language": "SFX",
-      "ShortName": "en_us_avs_system_prompt_error_offline_not_registered.wav",
-      "Path": "SFX\\en_us_avs_system_prompt_error_offline_not_registered_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
       "Id": "385451478",
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Lift_Curious_Short_09_WM.wav",
@@ -46158,13 +44302,6 @@
       "PrefetchSize": "1864"
      },
      {
-      "Id": "390975124",
-      "Language": "SFX",
-      "ShortName": "En_Au_Avs_System_Prompt_Error_Offline_Not_Connected_To_Internet.wav",
-      "Path": "SFX\\En_Au_Avs_System_Prompt_Error_Offline_Not_Connected_To_Internet_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
       "Id": "391546754",
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Head_Happy_Micro_07_WM.wav",
@@ -46189,13 +44326,6 @@
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Head_Neutral_Micro_04_WM.wav",
       "Path": "SFX\\Robot_Vic_Sfx__Head_Neutral_Micro_04_WM_18FE9C92.wem"
-     },
-     {
-      "Id": "397869776",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Disconnected.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Disconnected_18FE9C92.wem",
-      "PrefetchSize": "1864"
      },
      {
       "Id": "398897657",
@@ -46675,13 +44805,6 @@
       "PrefetchSize": "1864"
      },
      {
-      "Id": "462646033",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01_Short.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01_Short_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
       "Id": "463717889",
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Head_Frustrated_Short_09_WM.wav",
@@ -46766,13 +44889,6 @@
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Head_Neutral_Long_06_WM.wav",
       "Path": "SFX\\Robot_Vic_Sfx__Head_Neutral_Long_06_WM_18FE9C92.wem"
-     },
-     {
-      "Id": "471992505",
-      "Language": "SFX",
-      "ShortName": "En_Au_Avs_System_Prompt_Error_Offline_Not_Registered.wav",
-      "Path": "SFX\\En_Au_Avs_System_Prompt_Error_Offline_Not_Registered_18FE9C92.wem",
-      "PrefetchSize": "1864"
      },
      {
       "Id": "473161517",
@@ -46862,13 +44978,6 @@
       "PrefetchSize": "2764"
      },
      {
-      "Id": "484853542",
-      "Language": "SFX",
-      "ShortName": "En_Au_Avs_System_Prompt_Error_Offline_Lost_Connection.wav",
-      "Path": "SFX\\En_Au_Avs_System_Prompt_Error_Offline_Lost_Connection_39577E40.wem",
-      "PrefetchSize": "1864"
-     },
-     {
       "Id": "485036909",
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Power_On_Crooked_WM.wav",
@@ -46880,13 +44989,6 @@
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Emote_Curious_Long_02_WM.wav",
       "Path": "SFX\\Robot_Vic_Sfx__Emote_Curious_Long_02_WM_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "487935627",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Sfx__Timer_Set_WM.wav",
-      "Path": "SFX\\Robot_Vic_Sfx__Timer_Set_WM_75863587.wem",
       "PrefetchSize": "1864"
      },
      {
@@ -47120,13 +45222,6 @@
       "PrefetchSize": "1864"
      },
      {
-      "Id": "536768976",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound_Touch.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound_Touch_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
       "Id": "537088217",
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Head_Excited_Micro_06_WM.wav",
@@ -47226,13 +45321,6 @@
       "PrefetchSize": "1922"
      },
      {
-      "Id": "552855875",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_Utility_500ms_Blank.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_Utility_500ms_Blank_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
       "Id": "553343996",
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Head_Surprised_Micro_02_WM.wav",
@@ -47277,13 +45365,6 @@
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Lift_Sad_Micro_02_WM.wav",
       "Path": "SFX\\Robot_Vic_Sfx__Lift_Sad_Micro_02_WM_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "557810698",
-      "Language": "SFX",
-      "ShortName": "en_us_avs_system_prompt_error_offline_not_connected_to_internet.wav",
-      "Path": "SFX\\en_us_avs_system_prompt_error_offline_not_connected_to_internet_18FE9C92.wem",
       "PrefetchSize": "1864"
      },
      {
@@ -47995,13 +46076,6 @@
       "PrefetchSize": "1864"
      },
      {
-      "Id": "672491669",
-      "Language": "SFX",
-      "ShortName": "En_Uk_Avs_System_Prompt_Error_Offline_Not_Registered.wav",
-      "Path": "SFX\\En_Uk_Avs_System_Prompt_Error_Offline_Not_Registered_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
       "Id": "672523313",
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Holiday_Lights_Build_WM.wav",
@@ -48120,13 +46194,6 @@
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Head_Curious_Micro_08_WM.wav",
       "Path": "SFX\\Robot_Vic_Sfx__Head_Curious_Micro_08_WM_11DFCDB4.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "693349085",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_Ui_Wakesound_18FE9C92.wem",
       "PrefetchSize": "1864"
      },
      {
@@ -48520,13 +46587,6 @@
       "Path": "SFX\\Robot_Vic_Sfx__Head_Sad_Long_07_WM_18FE9C92.wem"
      },
      {
-      "Id": "771240503",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Connected.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_State_Bluetooth_Connected_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
       "Id": "771839792",
       "Language": "SFX",
       "ShortName": "Vic_Robot_Sfx_Lift_High_Petting_Level_02_02_48k_WM.wav",
@@ -48655,13 +46715,6 @@
       "Path": "SFX\\Robot_Vic_Sfx__Head_Angry_Micro_05_WM_C75709FA.wem"
      },
      {
-      "Id": "798725762",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_Ui_Endpointing_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
       "Id": "800964721",
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Lift_Curious_Micro_10_WM.wav",
@@ -48693,13 +46746,6 @@
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Head_Neutral_Micro_08_WM.wav",
       "Path": "SFX\\Robot_Vic_Sfx__Head_Neutral_Micro_08_WM_ADF2E49F.wem"
-     },
-     {
-      "Id": "804950849",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_01_18FE9C92.wem",
-      "PrefetchSize": "1864"
      },
      {
       "Id": "805423319",
@@ -48764,13 +46810,6 @@
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Emote_Weather_Windy_WM.wav",
       "Path": "SFX\\Robot_Vic_Sfx__Emote_Weather_Windy_WM_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "815558874",
-      "Language": "SFX",
-      "ShortName": "En_Uk_Avs_System_Prompt_Error_Offline_Not_Connected_To_Internet.wav",
-      "Path": "SFX\\En_Uk_Avs_System_Prompt_Error_Offline_Not_Connected_To_Internet_18FE9C92.wem",
       "PrefetchSize": "1864"
      },
      {
@@ -49140,13 +47179,6 @@
       "PrefetchSize": "1864"
      },
      {
-      "Id": "885518248",
-      "Language": "SFX",
-      "ShortName": "En_Au_Avs_System_Prompt_Error_Offline_Not_Connected_To_Service_Else.wav",
-      "Path": "SFX\\En_Au_Avs_System_Prompt_Error_Offline_Not_Connected_To_Service_Else_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
       "Id": "886620625",
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Head_Curious_Long_10_WM.wav",
@@ -49340,13 +47372,6 @@
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Head_Angry_Long_09_WM.wav",
       "Path": "SFX\\Robot_Vic_Sfx__Head_Angry_Long_09_WM_18FE9C92.wem"
-     },
-     {
-      "Id": "921668592",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_01.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_Alerts_Notification_01_18FE9C92.wem",
-      "PrefetchSize": "1864"
      },
      {
       "Id": "921863983",
@@ -49671,13 +47696,6 @@
       "PrefetchSize": "1864"
      },
      {
-      "Id": "967572836",
-      "Language": "SFX",
-      "ShortName": "En_Uk_Avs_System_Prompt_Error_Offline_Lost_Connection.wav",
-      "Path": "SFX\\En_Uk_Avs_System_Prompt_Error_Offline_Lost_Connection_7ACD883A.wem",
-      "PrefetchSize": "1864"
-     },
-     {
       "Id": "967700349",
       "Language": "English(US)",
       "ShortName": "Robot_Vo__Shared_Angry_Muttering_19_WM.wav",
@@ -49730,13 +47748,6 @@
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__Head_Happy_Micro_01_WM.wav",
       "Path": "SFX\\Robot_Vic_Sfx__Head_Happy_Micro_01_WM_0F66D131.wem"
-     },
-     {
-      "Id": "973934898",
-      "Language": "SFX",
-      "ShortName": "Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02.wav",
-      "Path": "SFX\\Robot_Vic_Alexa__Sfx_Sml_System_Alerts_Melodic_02_18FE9C92.wem",
-      "PrefetchSize": "1864"
      },
      {
       "Id": "975812487",
@@ -50305,13 +48316,6 @@
       "Language": "SFX",
       "ShortName": "Robot_Vic_Sfx__No_Wifi_Icon_WM.wav",
       "Path": "SFX\\Robot_Vic_Sfx__No_Wifi_Icon_WM_18FE9C92.wem",
-      "PrefetchSize": "1864"
-     },
-     {
-      "Id": "1067902202",
-      "Language": "SFX",
-      "ShortName": "en_us_avs_system_prompt_error_offline_not_connected_to_service_else.wav",
-      "Path": "SFX\\en_us_avs_system_prompt_error_offline_not_connected_to_service_else_18FE9C92.wem",
       "PrefetchSize": "1864"
      },
      {
